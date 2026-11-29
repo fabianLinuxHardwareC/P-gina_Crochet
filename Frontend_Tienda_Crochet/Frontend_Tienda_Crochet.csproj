@@ -7,7 +7,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="wwwroot\css\" />
     <Folder Include="wwwroot\img\categorias\" />
     <Folder Include="wwwroot\img\equipo\" />
     <Folder Include="wwwroot\img\general\" />
