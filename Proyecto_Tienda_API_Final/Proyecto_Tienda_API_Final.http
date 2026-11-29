@@ -1,0 +1,6 @@
+@Proyecto_Tienda_API_Final_HostAddress = http://localhost:5063
+
+GET {{Proyecto_Tienda_API_Final_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
