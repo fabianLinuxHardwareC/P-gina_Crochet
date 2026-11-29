@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Carrito | Tienda Web de Crochet</title>
+    </head>
+    <body>
+        <!-- Encabezado y navegación -->
+        <header>
+            <div class="marca">
+                <span>Logo</span>
+                <h1>Tienda Web de Crochet</h1>
+            </div>
+            <nav aria-label="Navegación principal">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="catalogo.html">Catálogo</a></li>
+                    <li><a href="carrito.html" aria-current="page">Carrito</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="soporte.html">Soporte</a></li>
+                    <li><a href="registrarse.html">Registrarse</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Contenido principal -->
+        <main>
+            <h2>Carrito</h2>
+            <div class="dos-columnas carrito">
+                <section class="panel">
+                    <h3>Artículos seleccionados</h3>
+                    <div class="contenedor-tabla">
+                        <table>
+                            <caption>Artículos del carrito (ejemplo)</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Producto</th>
+                                    <th scope="col">Precio unit.</th>
+                                    <th scope="col">Cantidad</th>
+                                    <th scope="col">Subtotal</th>
+                                    <th scope="col">Acción</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><span class="imagen-miniatura">Img.</span> Ovillo de lana</td>
+                                    <td>B/. 5.00</td>
+                                    <td><div class="control-cantidad"><button type="button" aria-label="Disminuir cantidad de Ovillo de lana">−</button> <input type="number" name="cantidad1" aria-label="Cantidad de Ovillo de lana" min="1" max="10" step="1" value="3"> <button type="button" aria-label="Aumentar cantidad de Ovillo de lana">+</button></div></td>
+                                    <td>B/. 15.00</td>
+                                    <td><button type="button" aria-label="Quitar Ovillo de lana">Quitar</button></td>
+                                </tr>
+                                <tr>
+                                    <td><span class="imagen-miniatura">Img.</span> Ganchillo</td>
+                                    <td>B/. 3.50</td>
+                                    <td><div class="control-cantidad"><button type="button" aria-label="Disminuir cantidad de Ganchillo">−</button> <input type="number" name="cantidad2" aria-label="Cantidad de Ganchillo" min="1" max="5" step="1" value="2"> <button type="button" aria-label="Aumentar cantidad de Ganchillo">+</button></div></td>
+                                    <td>B/. 7.00</td>
+                                    <td><button type="button" aria-label="Quitar Ganchillo">Quitar</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p>Modifica las cantidades o retira artículos antes de continuar.</p>
+                    <a class="boton" href="catalogo.html">Seguir comprando</a>
+                </section>
+                <aside class="panel resumen-carrito">
+                    <h3>Resumen del carrito</h3>
+                    <p>5 artículos</p>
+                    <p class="total">Total: <strong>B/. 22.00</strong></p>
+                    <p class="aviso">Inicia sesión para confirmar el pedido. Tu carrito se conservará.</p>
+                    <a class="boton" href="registrarse.html">Registrarse para continuar</a>
+                    <!-- Variante para cliente autenticado: JavaScript decidirá cuándo mostrarla. -->
+                    <div hidden id="carritoAutenticado"><a class="boton" href="confirmar-compra.html">Continuar a confirmación</a></div>
+                    <p class="mensaje" id="mensaje" role="status" hidden></p>
+                </aside>
+            </div>
+        </main>
+
+        <footer>
+            <p>Tienda Web de Crochet · Datos ilustrativos</p>
+            <p>Proyecto de Desarrollo de Software IV y V</p>
+        </footer>
+    </body>
+</html>

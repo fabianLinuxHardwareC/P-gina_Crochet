@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Iniciar sesión | Tienda Web de Crochet</title>
+    </head>
+    <body>
+        <!-- Encabezado y navegación -->
+        <header>
+            <div class="marca">
+                <span>Logo</span>
+                <h1>Tienda Web de Crochet</h1>
+            </div>
+            <nav aria-label="Navegación principal">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="catalogo.html">Catálogo</a></li>
+                    <li><a href="carrito.html">Carrito</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="soporte.html">Soporte</a></li>
+                    <li><a href="registrarse.html">Registrarse</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Contenido principal -->
+        <main>
+            <h2>Iniciar sesión</h2>
+            <div class="dos-columnas">
+                <section class="panel">
+                    <h3>Accede a tu cuenta</h3>
+                    <!-- Acceso común para clientes y administrador. El rol se verificará en el Backend. -->
+                    <form id="formLogin" method="post">
+                        <div class="campo">
+                            <label for="correo">Correo electrónico</label>
+                            <input type="email" id="correo" name="correo" placeholder="nombre@ejemplo.com" required autocomplete="username">
+                        </div>
+                        <div class="campo">
+                            <label for="contrasena">Contraseña</label>
+                            <input type="password" id="contrasena" name="contrasena" required autocomplete="current-password">
+                        </div>
+                        <button type="button" id="iniciarSesion">Iniciar sesión</button>
+                    </form>
+                    <p class="aviso">Si no puedes ingresar, revisa el correo y la contraseña.</p>
+                    <p class="mensaje" id="mensaje" role="status" hidden></p>
+                </section>
+                <aside class="panel">
+                    <h3>¿Aún no tienes cuenta?</h3>
+                    <p>Crea una cuenta de cliente para confirmar pedidos simulados.</p>
+                    <a class="boton" href="crear-cuenta.html">Crear cuenta</a>
+                </aside>
+            </div>
+        </main>
+
+        <footer>
+            <p>Tienda Web de Crochet · Datos ilustrativos</p>
+            <p>Proyecto de Desarrollo de Software IV y V</p>
+        </footer>
+    </body>
+</html>

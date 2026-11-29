@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Crear cuenta | Tienda Web de Crochet</title>
+    </head>
+    <body>
+        <!-- Encabezado y navegación -->
+        <header>
+            <div class="marca">
+                <span>Logo</span>
+                <h1>Tienda Web de Crochet</h1>
+            </div>
+            <nav aria-label="Navegación principal">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="catalogo.html">Catálogo</a></li>
+                    <li><a href="carrito.html">Carrito</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="soporte.html">Soporte</a></li>
+                    <li><a href="registrarse.html">Registrarse</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Contenido principal -->
+        <main>
+            <h2>Crear cuenta</h2>
+            <div class="dos-columnas">
+                <section class="panel">
+                    <h3>Datos de tu cuenta</h3>
+                    <!-- El registro se conectará a la API en una etapa posterior. -->
+                    <form id="formRegistro" method="post">
+                        <div class="fila-campos">
+                            <div class="campo">
+                                <label for="nombre">Nombre</label>
+                                <input type="text" id="nombre" name="nombre" placeholder="Nombre" required autocomplete="given-name">
+                            </div>
+                            <div class="campo">
+                                <label for="apellido">Apellido</label>
+                                <input type="text" id="apellido" name="apellido" placeholder="Apellido" required autocomplete="family-name">
+                            </div>
+                        </div>
+                        <div class="campo">
+                            <label for="correo">Correo electrónico</label>
+                            <input type="email" id="correo" name="correo" placeholder="nombre@ejemplo.com" required autocomplete="email">
+                        </div>
+                        <div class="campo">
+                            <label for="contrasena">Contraseña</label>
+                            <input type="password" id="contrasena" name="contrasena" required autocomplete="new-password">
+                        </div>
+                        <div class="campo">
+                            <label for="confirmarContrasena">Confirmar contraseña</label>
+                            <input type="password" id="confirmarContrasena" name="confirmarContrasena" required autocomplete="new-password">
+                        </div>
+                        <button type="button" id="crearCuenta">Crear cuenta</button>
+                    </form>
+                    <p class="aviso">Todos los campos son obligatorios. Las contraseñas deben coincidir.</p>
+                    <p class="mensaje" id="mensaje" role="status" hidden></p>
+                </section>
+                <aside class="panel">
+                    <h3>¿Ya tienes cuenta?</h3>
+                    <p>Inicia sesión con tus credenciales para continuar tu compra.</p>
+                    <a class="boton" href="iniciar-sesion.html">Iniciar sesión</a>
+                </aside>
+            </div>
+        </main>
+
+        <footer>
+            <p>Tienda Web de Crochet · Datos ilustrativos</p>
+            <p>Proyecto de Desarrollo de Software IV y V</p>
+        </footer>
+    </body>
+</html>

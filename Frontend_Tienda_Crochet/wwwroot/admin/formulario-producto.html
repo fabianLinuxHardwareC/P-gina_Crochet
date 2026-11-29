@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Crear / editar producto | Administración | Crochet</title>
+    </head>
+    <body class="administracion">
+        <!-- Encabezado y navegación -->
+        <header>
+            <div class="marca">
+                <span>Logo</span>
+                <h1>Administración | Crochet</h1>
+            </div>
+            <nav aria-label="Navegación principal">
+                <ul>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="pedidos.html">Pedidos</a></li>
+                    <li><button type="button" id="cerrarSesion">Cerrar sesión</button></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Contenido principal -->
+        <main>
+            <h2>Crear / editar producto</h2>
+            <div class="dos-columnas">
+                <section class="panel">
+                    <h3>Datos del producto</h3>
+                    <!-- El mismo formulario servirá para crear y editar. Los valores se cargarán posteriormente. -->
+                    <form id="formProducto" method="post">
+                        <div class="campo">
+                            <label for="nombre">Nombre</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Nombre del producto" required>
+                        </div>
+                        <div class="campo">
+                            <label for="descripcion">Descripción</label>
+                            <textarea id="descripcion" name="descripcion" rows="4" required></textarea>
+                        </div>
+                        <div class="campo">
+                            <label for="categoria">Categoría</label>
+                            <select id="categoria" name="categoria" required>
+                                <option value="">Seleccionar categoría</option>
+                                <option>Productos artesanales</option>
+                                <option>Hilos y lanas</option>
+                                <option>Herramientas</option>
+                                <option>Accesorios</option>
+                            </select>
+                        </div>
+                        <div class="fila-campos">
+                            <div class="campo">
+                                <label for="precio">Precio (B/.)</label>
+                                <input type="number" id="precio" name="precio" placeholder="5.00" min="0.01" step="0.01" required>
+                            </div>
+                            <div class="campo">
+                                <label for="stock">Stock</label>
+                                <input type="number" id="stock" name="stock" placeholder="10" min="0" step="1" required>
+                            </div>
+                        </div>
+                        <div class="campo">
+                            <label for="imagen">Imagen</label>
+                            <input type="text" id="imagen" name="imagen" placeholder="Referencia de imagen (por definir)">
+                        </div>
+                        <div class="acciones">
+                            <button type="button" id="guardarProducto">Guardar</button>
+                            <a class="boton" href="productos.html">Cancelar</a>
+                        </div>
+                    </form>
+                    <p class="aviso">Precio mayor que cero; stock entero no negativo. Nombre y categoría válidos.</p>
+                    <p class="mensaje" id="mensaje" role="status" hidden></p>
+                </section>
+                <aside class="panel">
+                    <h3>Vista previa</h3>
+                    <div class="imagen-producto">Imagen del producto</div>
+                </aside>
+            </div>
+        </main>
+
+        <footer>
+            <p>Administración · Datos ilustrativos</p>
+            <p>Proyecto de Desarrollo de Software IV y V</p>
+        </footer>
+    </body>
+</html>

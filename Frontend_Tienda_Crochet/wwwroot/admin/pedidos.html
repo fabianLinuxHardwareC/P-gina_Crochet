@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Pedidos registrados | Administración | Crochet</title>
+    </head>
+    <body class="administracion">
+        <!-- Encabezado y navegación -->
+        <header>
+            <div class="marca">
+                <span>Logo</span>
+                <h1>Administración | Crochet</h1>
+            </div>
+            <nav aria-label="Navegación principal">
+                <ul>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="pedidos.html" aria-current="page">Pedidos</a></li>
+                    <li><button type="button" id="cerrarSesion">Cerrar sesión</button></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Contenido principal -->
+        <main>
+            <h2>Pedidos registrados</h2>
+            <section class="panel">
+                <h3>Pedidos de clientes</h3>
+                <div class="contenedor-tabla">
+                    <table>
+                        <caption>Pedidos registrados (ejemplo)</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Pedido</th>
+                                <th scope="col">Fecha</th>
+                                <th scope="col">Cliente</th>
+                                <th scope="col">Total</th>
+                                <th scope="col">Acción</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>PED-001</td>
+                                <td>27/11/2026</td>
+                                <td>María Ejemplo</td>
+                                <td>B/. 22.00</td>
+                                <td><a class="boton" href="detalle-pedido.html">Ver detalle</a></td>
+                            </tr>
+                            <tr>
+                                <td>PED-002</td>
+                                <td>27/11/2026</td>
+                                <td>Cliente Ejemplo</td>
+                                <td>B/. 5.00</td>
+                                <td><a class="boton" href="detalle-pedido.html">Ver detalle</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="aviso">Consulta de pedidos simulados. No se permiten modificaciones, cobros ni eliminación de pedidos.</p>
+                <p class="mensaje" id="mensaje" role="status" hidden></p>
+            </section>
+        </main>
+
+        <footer>
+            <p>Administración · Datos ilustrativos</p>
+            <p>Proyecto de Desarrollo de Software IV y V</p>
+        </footer>
+    </body>
+</html>

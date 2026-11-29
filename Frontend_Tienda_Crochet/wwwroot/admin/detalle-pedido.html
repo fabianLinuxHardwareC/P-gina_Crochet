@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Detalle del pedido | Administración | Crochet</title>
+    </head>
+    <body class="administracion">
+        <!-- Encabezado y navegación -->
+        <header>
+            <div class="marca">
+                <span>Logo</span>
+                <h1>Administración | Crochet</h1>
+            </div>
+            <nav aria-label="Navegación principal">
+                <ul>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="pedidos.html">Pedidos</a></li>
+                    <li><button type="button" id="cerrarSesion">Cerrar sesión</button></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Contenido principal -->
+        <main>
+            <h2>Detalle del pedido</h2>
+            <div class="dos-columnas">
+                <section class="panel">
+                    <h3>Pedido PED-001 (ejemplo)</h3>
+                    <p>Fecha: 27/11/2026</p>
+                    <p>Cliente: María Ejemplo</p>
+                    <p>maria@example.com</p>
+                    <a class="boton" href="pedidos.html">Volver a pedidos</a>
+                </section>
+                <section class="panel">
+                    <h3>Detalle de artículos</h3>
+                    <div class="contenedor-tabla">
+                        <table>
+                            <caption>Productos del pedido</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Producto</th>
+                                    <th scope="col">Cantidad</th>
+                                    <th scope="col">Precio histórico</th>
+                                    <th scope="col">Subtotal</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Ovillo de lana</td>
+                                    <td>3</td>
+                                    <td>B/. 5.00</td>
+                                    <td>B/. 15.00</td>
+                                </tr>
+                                <tr>
+                                    <td>Ganchillo</td>
+                                    <td>2</td>
+                                    <td>B/. 3.50</td>
+                                    <td>B/. 7.00</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="total">Total del pedido: <strong>B/. 22.00</strong></p>
+                    <p class="aviso">El precio unitario histórico se conserva y no puede editarse desde esta vista.</p>
+                    <p class="mensaje" id="mensaje" role="status" hidden></p>
+                </section>
+            </div>
+        </main>
+
+        <footer>
+            <p>Administración · Datos ilustrativos</p>
+            <p>Proyecto de Desarrollo de Software IV y V</p>
+        </footer>
+    </body>
+</html>

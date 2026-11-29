@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Gestión de productos | Administración | Crochet</title>
+    </head>
+    <body class="administracion">
+        <!-- Encabezado y navegación -->
+        <header>
+            <div class="marca">
+                <span>Logo</span>
+                <h1>Administración | Crochet</h1>
+            </div>
+            <nav aria-label="Navegación principal">
+                <ul>
+                    <li><a href="productos.html" aria-current="page">Productos</a></li>
+                    <li><a href="pedidos.html">Pedidos</a></li>
+                    <li><button type="button" id="cerrarSesion">Cerrar sesión</button></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Contenido principal -->
+        <main>
+            <h2>Gestión de productos</h2>
+            <div class="acciones"><a class="boton" href="formulario-producto.html">Nuevo producto</a></div>
+            <section class="panel">
+                <h3>Productos e inventario</h3>
+                <div class="contenedor-tabla">
+                    <table>
+                        <caption>Productos registrados (ejemplo)</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Producto</th>
+                                <th scope="col">Categoría</th>
+                                <th scope="col">Precio</th>
+                                <th scope="col">Stock</th>
+                                <th scope="col">Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Ovillo de lana</td>
+                                <td>Hilos y lanas</td>
+                                <td>B/. 5.00</td>
+                                <td>10</td>
+                                <td><a class="boton" href="formulario-producto.html">Editar</a> <button type="button" aria-label="Eliminar Ovillo de lana">Eliminar</button></td>
+                            </tr>
+                            <tr>
+                                <td>Ganchillo</td>
+                                <td>Herramientas</td>
+                                <td>B/. 3.50</td>
+                                <td>5</td>
+                                <td><a class="boton" href="formulario-producto.html">Editar</a> <button type="button" aria-label="Eliminar Ganchillo">Eliminar</button></td>
+                            </tr>
+                            <tr>
+                                <td>Amigurumi</td>
+                                <td>Productos artesanales</td>
+                                <td>B/. 18.00</td>
+                                <td>0</td>
+                                <td><a class="boton" href="formulario-producto.html">Editar</a> <button type="button" aria-label="Eliminar Amigurumi">Eliminar</button></td>
+                            </tr>
+                            <tr>
+                                <td>Marcadores de puntos</td>
+                                <td>Accesorios</td>
+                                <td>B/. 2.50</td>
+                                <td>8</td>
+                                <td><a class="boton" href="formulario-producto.html">Editar</a> <button type="button" aria-label="Eliminar Marcadores de puntos">Eliminar</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="aviso">No se permite eliminar productos asociados a pedidos existentes.</p>
+                <p class="mensaje" id="mensaje" role="status" hidden></p>
+            </section>
+        </main>
+
+        <footer>
+            <p>Administración · Datos ilustrativos</p>
+            <p>Proyecto de Desarrollo de Software IV y V</p>
+        </footer>
+    </body>
+</html>
