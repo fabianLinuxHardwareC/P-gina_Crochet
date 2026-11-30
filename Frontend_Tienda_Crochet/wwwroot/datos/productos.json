@@ -1,0 +1,616 @@
+{
+  "tienda": "Tienda Web de Crochet",
+  "version": "1.0",
+  "categorias": [
+    {
+      "id": "CAT01",
+      "nombre": "Productos artesanales",
+      "slug": "productos-artesanales"
+    },
+    {
+      "id": "CAT02",
+      "nombre": "Hilos y lanas",
+      "slug": "hilos-lanas"
+    },
+    {
+      "id": "CAT03",
+      "nombre": "Herramientas",
+      "slug": "herramientas"
+    },
+    {
+      "id": "CAT04",
+      "nombre": "Accesorios",
+      "slug": "accesorios"
+    }
+  ],
+  "recursos": [
+    {
+      "tipo": "logo",
+      "archivo": "logo.png",
+      "ubicacion": "img/general/",
+      "busqueda": "logo crochet pastel minimalista"
+    },
+    {
+      "tipo": "banner",
+      "archivo": "banner.jpg",
+      "ubicacion": "img/general/",
+      "busqueda": "pastel crochet yarn balls handmade banner"
+    },
+    {
+      "tipo": "categoria",
+      "archivo": "artesanias.jpg",
+      "ubicacion": "img/categorias/",
+      "busqueda": "handmade crochet products product photo"
+    },
+    {
+      "tipo": "categoria",
+      "archivo": "hilos-lanas.jpg",
+      "ubicacion": "img/categorias/",
+      "busqueda": "yarn skeins product photo pastel"
+    },
+    {
+      "tipo": "categoria",
+      "archivo": "herramientas.jpg",
+      "ubicacion": "img/categorias/",
+      "busqueda": "crochet hooks tools product photo"
+    },
+    {
+      "tipo": "categoria",
+      "archivo": "accesorios.jpg",
+      "ubicacion": "img/categorias/",
+      "busqueda": "crochet accessories stitch markers product photo"
+    }
+  ],
+  "productos": [
+    {
+      "id": "PROD001",
+      "nombre": "Amigurumi Conejita Rosa",
+      "categoriaId": "CAT01",
+      "precio": 18.5,
+      "stock": 8,
+      "descripcion": "Muñeco tejido a crochet en tono pastel, ideal para regalo.",
+      "imagen": "amigurumi-conejita-rosa.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD002",
+      "nombre": "Amigurumi Osito Menta",
+      "categoriaId": "CAT01",
+      "precio": 19.99,
+      "stock": 6,
+      "descripcion": "Osito tejido a mano con acabado suave y detalles bordados.",
+      "imagen": "amigurumi-osito-menta.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD003",
+      "nombre": "Amigurumi Dinosaurio Lavanda",
+      "categoriaId": "CAT01",
+      "precio": 21.0,
+      "stock": 5,
+      "descripcion": "Figura decorativa tejida a crochet para habitación infantil.",
+      "imagen": "amigurumi-dinosaurio-lavanda.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD004",
+      "nombre": "Bolso Crochet Beige",
+      "categoriaId": "CAT01",
+      "precio": 24.75,
+      "stock": 4,
+      "descripcion": "Bolso artesanal de uso diario con asas resistentes.",
+      "imagen": "bolso-crochet-beige.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD005",
+      "nombre": "Bolso Crochet Rosa Pastel",
+      "categoriaId": "CAT01",
+      "precio": 26.5,
+      "stock": 3,
+      "descripcion": "Bolso tejido a mano con estilo juvenil y delicado.",
+      "imagen": "bolso-crochet-rosa-pastel.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD006",
+      "nombre": "Monedero Crochet Flor",
+      "categoriaId": "CAT01",
+      "precio": 9.5,
+      "stock": 10,
+      "descripcion": "Pequeño monedero tejido con diseño floral.",
+      "imagen": "monedero-crochet-flor.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD007",
+      "nombre": "Portavasos Crochet Set x4",
+      "categoriaId": "CAT01",
+      "precio": 11.25,
+      "stock": 7,
+      "descripcion": "Juego de 4 portavasos tejidos a mano.",
+      "imagen": "portavasos-crochet-set-x4.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD008",
+      "nombre": "Cesta Organizadora Crochet",
+      "categoriaId": "CAT01",
+      "precio": 15.0,
+      "stock": 5,
+      "descripcion": "Cesta decorativa para organizar accesorios o lanas.",
+      "imagen": "cesta-organizadora-crochet.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD009",
+      "nombre": "Top Crochet Verano",
+      "categoriaId": "CAT01",
+      "precio": 28.0,
+      "stock": 2,
+      "descripcion": "Prenda tejida a crochet ligera y fresca.",
+      "imagen": "top-crochet-verano.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD010",
+      "nombre": "Diadema Crochet Tulipan",
+      "categoriaId": "CAT01",
+      "precio": 7.8,
+      "stock": 9,
+      "descripcion": "Diadema artesanal con motivo de tulipán.",
+      "imagen": "diadema-crochet-tulipan.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD011",
+      "nombre": "Lana Acrílica Rosa Pastel",
+      "categoriaId": "CAT02",
+      "precio": 4.2,
+      "stock": 20,
+      "descripcion": "Ovillo de lana acrílica suave para proyectos de crochet.",
+      "imagen": "lana-acrilica-rosa-pastel.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD012",
+      "nombre": "Lana Acrílica Menta",
+      "categoriaId": "CAT02",
+      "precio": 4.2,
+      "stock": 18,
+      "descripcion": "Ovillo de lana acrílica color menta.",
+      "imagen": "lana-acrilica-menta.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD013",
+      "nombre": "Lana Acrílica Lavanda",
+      "categoriaId": "CAT02",
+      "precio": 4.2,
+      "stock": 16,
+      "descripcion": "Ovillo de lana acrílica color lavanda.",
+      "imagen": "lana-acrilica-lavanda.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD014",
+      "nombre": "Hilo de Algodón Crudo",
+      "categoriaId": "CAT02",
+      "precio": 5.1,
+      "stock": 12,
+      "descripcion": "Hilo de algodón para prendas y amigurumis.",
+      "imagen": "hilo-de-algodon-crudo.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD015",
+      "nombre": "Hilo de Algodón Coral",
+      "categoriaId": "CAT02",
+      "precio": 5.1,
+      "stock": 10,
+      "descripcion": "Hilo de algodón color coral, resistente y suave.",
+      "imagen": "hilo-de-algodon-coral.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD016",
+      "nombre": "Pack Lanas Pastel x5",
+      "categoriaId": "CAT02",
+      "precio": 19.9,
+      "stock": 6,
+      "descripcion": "Set de 5 ovillos en tonos pastel surtidos.",
+      "imagen": "pack-lanas-pastel-x5.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD017",
+      "nombre": "Lana Multicolor Fantasía",
+      "categoriaId": "CAT02",
+      "precio": 6.3,
+      "stock": 8,
+      "descripcion": "Ovillo multicolor para proyectos decorativos.",
+      "imagen": "lana-multicolor-fantasia.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD018",
+      "nombre": "Trapillo Suave Beige",
+      "categoriaId": "CAT02",
+      "precio": 7.4,
+      "stock": 7,
+      "descripcion": "Trapillo para cestas y bolsos tejidos.",
+      "imagen": "trapillo-suave-beige.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD019",
+      "nombre": "Ganchillo Ergonómico 3.5 mm",
+      "categoriaId": "CAT03",
+      "precio": 3.9,
+      "stock": 14,
+      "descripcion": "Ganchillo con mango ergonómico para mayor comodidad.",
+      "imagen": "ganchillo-ergonomico-3-5-mm.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD020",
+      "nombre": "Ganchillo Ergonómico 4.0 mm",
+      "categoriaId": "CAT03",
+      "precio": 3.9,
+      "stock": 14,
+      "descripcion": "Ganchillo con mango ergonómico tamaño 4.0 mm.",
+      "imagen": "ganchillo-ergonomico-4-0-mm.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD021",
+      "nombre": "Ganchillo Ergonómico 5.0 mm",
+      "categoriaId": "CAT03",
+      "precio": 4.1,
+      "stock": 13,
+      "descripcion": "Ganchillo ergonómico para lana mediana.",
+      "imagen": "ganchillo-ergonomico-5-0-mm.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD022",
+      "nombre": "Set de Ganchillos x9",
+      "categoriaId": "CAT03",
+      "precio": 16.5,
+      "stock": 5,
+      "descripcion": "Juego de agujas de crochet de varios tamaños.",
+      "imagen": "set-de-ganchillos-x9.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD023",
+      "nombre": "Tijera Pequeña de Costura",
+      "categoriaId": "CAT03",
+      "precio": 5.6,
+      "stock": 11,
+      "descripcion": "Tijera compacta ideal para remates y costura.",
+      "imagen": "tijera-pequena-de-costura.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD024",
+      "nombre": "Agujas Laneras x3",
+      "categoriaId": "CAT03",
+      "precio": 2.8,
+      "stock": 18,
+      "descripcion": "Agujas para coser y cerrar piezas tejidas.",
+      "imagen": "agujas-laneras-x3.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD025",
+      "nombre": "Contador de Filas Manual",
+      "categoriaId": "CAT03",
+      "precio": 6.25,
+      "stock": 9,
+      "descripcion": "Accesorio para llevar control de vueltas y filas.",
+      "imagen": "contador-de-filas-manual.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD026",
+      "nombre": "Regla Medidora para Ganchillos",
+      "categoriaId": "CAT03",
+      "precio": 4.7,
+      "stock": 8,
+      "descripcion": "Regla con medidor de agujas y muestras.",
+      "imagen": "regla-medidora-para-ganchillos.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD027",
+      "nombre": "Estuche para Ganchillos",
+      "categoriaId": "CAT03",
+      "precio": 8.9,
+      "stock": 7,
+      "descripcion": "Organizador textil para agujas y herramientas.",
+      "imagen": "estuche-para-ganchillos.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD028",
+      "nombre": "Marcadores de Punto x20",
+      "categoriaId": "CAT04",
+      "precio": 3.75,
+      "stock": 15,
+      "descripcion": "Marcadores de punto plásticos para crochet.",
+      "imagen": "marcadores-de-punto-x20.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD029",
+      "nombre": "Marcadores de Punto Corazón x20",
+      "categoriaId": "CAT04",
+      "precio": 4.2,
+      "stock": 12,
+      "descripcion": "Marcadores con diseño de corazón en colores surtidos.",
+      "imagen": "marcadores-de-punto-corazon-x20.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD030",
+      "nombre": "Ojos de Seguridad x50",
+      "categoriaId": "CAT04",
+      "precio": 5.8,
+      "stock": 10,
+      "descripcion": "Set de ojos de seguridad para amigurumis.",
+      "imagen": "ojos-de-seguridad-x50.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD031",
+      "nombre": "Relleno Siliconado 250 g",
+      "categoriaId": "CAT04",
+      "precio": 6.9,
+      "stock": 9,
+      "descripcion": "Relleno para muñecos y cojines tejidos.",
+      "imagen": "relleno-siliconado-250g.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD032",
+      "nombre": "Botones Decorativos x12",
+      "categoriaId": "CAT04",
+      "precio": 3.6,
+      "stock": 14,
+      "descripcion": "Botones decorativos para prendas y accesorios.",
+      "imagen": "botones-decorativos-x12.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD033",
+      "nombre": "Etiquetas Handmade x10",
+      "categoriaId": "CAT04",
+      "precio": 4.5,
+      "stock": 11,
+      "descripcion": "Etiquetas decorativas para productos terminados.",
+      "imagen": "etiquetas-handmade-x10.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD034",
+      "nombre": "Base de Bolso de Madera",
+      "categoriaId": "CAT04",
+      "precio": 7.95,
+      "stock": 6,
+      "descripcion": "Base rígida para bolsos tejidos a crochet.",
+      "imagen": "base-de-bolso-de-madera.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD035",
+      "nombre": "Anillos de Madera x6",
+      "categoriaId": "CAT04",
+      "precio": 4.85,
+      "stock": 8,
+      "descripcion": "Aros decorativos y funcionales para bolsos o sonajeros.",
+      "imagen": "anillos-de-madera-x6.jpg",
+      "estado": "activo",
+      "reservadoParaEmprendimiento": false
+    },
+    {
+      "id": "PROD036",
+      "nombre": "Producto mamá 01",
+      "categoriaId": "CAT01",
+      "precio": 0.0,
+      "stock": 0,
+      "descripcion": "Espacio reservado para productos del emprendimiento de tu madre.",
+      "imagen": "",
+      "estado": "reservado",
+      "reservadoParaEmprendimiento": true
+    },
+    {
+      "id": "PROD037",
+      "nombre": "Producto mamá 02",
+      "categoriaId": "CAT01",
+      "precio": 0.0,
+      "stock": 0,
+      "descripcion": "Espacio reservado para productos del emprendimiento de tu madre.",
+      "imagen": "",
+      "estado": "reservado",
+      "reservadoParaEmprendimiento": true
+    },
+    {
+      "id": "PROD038",
+      "nombre": "Producto mamá 03",
+      "categoriaId": "CAT01",
+      "precio": 0.0,
+      "stock": 0,
+      "descripcion": "Espacio reservado para productos del emprendimiento de tu madre.",
+      "imagen": "",
+      "estado": "reservado",
+      "reservadoParaEmprendimiento": true
+    },
+    {
+      "id": "PROD039",
+      "nombre": "Producto mamá 04",
+      "categoriaId": "CAT01",
+      "precio": 0.0,
+      "stock": 0,
+      "descripcion": "Espacio reservado para productos del emprendimiento de tu madre.",
+      "imagen": "",
+      "estado": "reservado",
+      "reservadoParaEmprendimiento": true
+    },
+    {
+      "id": "PROD040",
+      "nombre": "Producto mamá 05",
+      "categoriaId": "CAT01",
+      "precio": 0.0,
+      "stock": 0,
+      "descripcion": "Espacio reservado para productos del emprendimiento de tu madre.",
+      "imagen": "",
+      "estado": "reservado",
+      "reservadoParaEmprendimiento": true
+    },
+    {
+      "id": "PROD041",
+      "nombre": "Producto mamá 06",
+      "categoriaId": "CAT01",
+      "precio": 0.0,
+      "stock": 0,
+      "descripcion": "Espacio reservado para productos del emprendimiento de tu madre.",
+      "imagen": "",
+      "estado": "reservado",
+      "reservadoParaEmprendimiento": true
+    },
+    {
+      "id": "PROD042",
+      "nombre": "Producto mamá 07",
+      "categoriaId": "CAT01",
+      "precio": 0.0,
+      "stock": 0,
+      "descripcion": "Espacio reservado para productos del emprendimiento de tu madre.",
+      "imagen": "",
+      "estado": "reservado",
+      "reservadoParaEmprendimiento": true
+    },
+    {
+      "id": "PROD043",
+      "nombre": "Producto mamá 08",
+      "categoriaId": "CAT01",
+      "precio": 0.0,
+      "stock": 0,
+      "descripcion": "Espacio reservado para productos del emprendimiento de tu madre.",
+      "imagen": "",
+      "estado": "reservado",
+      "reservadoParaEmprendimiento": true
+    },
+    {
+      "id": "PROD044",
+      "nombre": "Producto mamá 09",
+      "categoriaId": "CAT01",
+      "precio": 0.0,
+      "stock": 0,
+      "descripcion": "Espacio reservado para productos del emprendimiento de tu madre.",
+      "imagen": "",
+      "estado": "reservado",
+      "reservadoParaEmprendimiento": true
+    },
+    {
+      "id": "PROD045",
+      "nombre": "Producto mamá 10",
+      "categoriaId": "CAT01",
+      "precio": 0.0,
+      "stock": 0,
+      "descripcion": "Espacio reservado para productos del emprendimiento de tu madre.",
+      "imagen": "",
+      "estado": "reservado",
+      "reservadoParaEmprendimiento": true
+    },
+    {
+      "id": "PROD046",
+      "nombre": "Producto mamá 11",
+      "categoriaId": "CAT01",
+      "precio": 0.0,
+      "stock": 0,
+      "descripcion": "Espacio reservado para productos del emprendimiento de tu madre.",
+      "imagen": "",
+      "estado": "reservado",
+      "reservadoParaEmprendimiento": true
+    },
+    {
+      "id": "PROD047",
+      "nombre": "Producto mamá 12",
+      "categoriaId": "CAT01",
+      "precio": 0.0,
+      "stock": 0,
+      "descripcion": "Espacio reservado para productos del emprendimiento de tu madre.",
+      "imagen": "",
+      "estado": "reservado",
+      "reservadoParaEmprendimiento": true
+    },
+    {
+      "id": "PROD048",
+      "nombre": "Producto mamá 13",
+      "categoriaId": "CAT01",
+      "precio": 0.0,
+      "stock": 0,
+      "descripcion": "Espacio reservado para productos del emprendimiento de tu madre.",
+      "imagen": "",
+      "estado": "reservado",
+      "reservadoParaEmprendimiento": true
+    },
+    {
+      "id": "PROD049",
+      "nombre": "Producto mamá 14",
+      "categoriaId": "CAT01",
+      "precio": 0.0,
+      "stock": 0,
+      "descripcion": "Espacio reservado para productos del emprendimiento de tu madre.",
+      "imagen": "",
+      "estado": "reservado",
+      "reservadoParaEmprendimiento": true
+    },
+    {
+      "id": "PROD050",
+      "nombre": "Producto mamá 15",
+      "categoriaId": "CAT01",
+      "precio": 0.0,
+      "stock": 0,
+      "descripcion": "Espacio reservado para productos del emprendimiento de tu madre.",
+      "imagen": "",
+      "estado": "reservado",
+      "reservadoParaEmprendimiento": true
+    }
+  ]
+}
