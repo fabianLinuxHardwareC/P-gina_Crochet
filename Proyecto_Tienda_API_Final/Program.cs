@@ -18,22 +18,6 @@ builder.Services.AddOpenApi();
 
 var app = builder.Build();
 
-// Prueba temporal de conexión.
-using (var scope = app.Services.CreateScope())
-{
-    var contexto = scope.ServiceProvider
-        .GetRequiredService<TiendaCrochetDbContext>();
-
-    if (contexto.Database.CanConnect())
-    {
-        Console.WriteLine("Conexion exitosa a SQL Server.");
-    }
-    else
-    {
-        Console.WriteLine("Error al conectar con SQL Server.");
-    }
-}
-
 // Habilitar OpenAPI en desarrollo.
 if (app.Environment.IsDevelopment())
 {
