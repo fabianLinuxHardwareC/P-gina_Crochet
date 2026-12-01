@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/estilos.css">
     <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/catalogo.css">
+    <script src="js/catalogo.js" defer></script>
 
     <title>Catálogo | Tienda Web de Crochet</title>
 </head>
@@ -33,47 +35,17 @@
             <section class="filtros-categorias" aria-labelledby="tituloCategorias">
                 <h3 id="tituloCategorias">Categorías</h3>
                 <div class="acciones">
-                    <button type="button">Todas</button>
-                    <button type="button">Productos artesanales</button>
-                    <button type="button">Hilos y lanas</button>
-                    <button type="button">Herramientas</button>
-                    <button type="button">Accesorios</button>
+                    <button type="button" data-categoria="todas" aria-pressed="true" disabled>Todas</button>
+                    <button type="button" data-categoria="CAT01" aria-pressed="false" disabled>Productos artesanales</button>
+                    <button type="button" data-categoria="CAT02" aria-pressed="false" disabled>Hilos y lanas</button>
+                    <button type="button" data-categoria="CAT03" aria-pressed="false" disabled>Herramientas</button>
+                    <button type="button" data-categoria="CAT04" aria-pressed="false" disabled>Accesorios</button>
                 </div>
             </section>
-            <section class="contenedor-productos" aria-label="Productos disponibles">
-                <article class="tarjeta-producto">
-                    <h3>Ovillo de lana</h3>
-                    <div class="imagen-producto">Imagen del producto</div>
-                    <p class="precio">B/. 5.00</p>
-                    <p>Hilos y lanas</p>
-                    <p class="disponibilidad">10 unidades disponibles</p>
-                    <a href="detalle-producto.html">Ver detalle</a>
-                </article>
-                <article class="tarjeta-producto">
-                    <h3>Ganchillo</h3>
-                    <div class="imagen-producto">Imagen del producto</div>
-                    <p class="precio">B/. 3.50</p>
-                    <p>Herramientas</p>
-                    <p class="disponibilidad">5 unidades disponibles</p>
-                    <a href="detalle-producto.html">Ver detalle</a>
-                </article>
-                <article class="tarjeta-producto">
-                    <h3>Amigurumi</h3>
-                    <div class="imagen-producto">Imagen del producto</div>
-                    <p class="precio">B/. 18.00</p>
-                    <p>Productos artesanales</p>
-                    <p class="disponibilidad">Agotado</p>
-                    <a href="detalle-producto.html">Ver detalle</a>
-                </article>
-                <article class="tarjeta-producto">
-                    <h3>Marcadores de puntos</h3>
-                    <div class="imagen-producto">Imagen del producto</div>
-                    <p class="precio">B/. 2.50</p>
-                    <p>Accesorios</p>
-                    <p class="disponibilidad">8 unidades disponibles</p>
-                    <a href="detalle-producto.html">Ver detalle</a>
-                </article>
-            </section>
+            <p id="cantidadProductos" class="cantidad-productos" role="status"></p>
+            <p class="aviso aviso-fotografias">Fotografías ilustrativas; los colores, cantidades y modelos pueden diferir de los productos descritos.</p>
+            <section id="productos" class="contenedor-productos" aria-label="Productos del catálogo" aria-busy="true"></section>
+            <noscript><p class="aviso">Activa JavaScript para consultar los productos.</p></noscript>
             <p class="aviso">Los productos agotados pueden consultarse, pero no agregarse al carrito.</p>
             <p class="mensaje" id="mensaje" role="status" hidden></p>
         </main>
@@ -81,6 +53,7 @@
         <footer>
             <p>Tienda Web de Crochet · Datos ilustrativos</p>
             <p>Proyecto de Desarrollo de Software IV y V</p>
+            <p><a href="creditos-imagenes.html">Créditos de fotografías</a></p>
         </footer>
     </body>
 </html>

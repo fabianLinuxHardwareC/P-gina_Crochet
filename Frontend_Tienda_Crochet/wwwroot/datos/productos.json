@@ -1,6 +1,6 @@
 {
   "tienda": "Tienda Web de Crochet",
-  "version": "1.0",
+  "version": "1.2",
   "categorias": [
     {
       "id": "CAT01",
@@ -69,7 +69,7 @@
       "precio": 18.5,
       "stock": 8,
       "descripcion": "Muñeco tejido a crochet en tono pastel, ideal para regalo.",
-      "imagen": "amigurumi-conejita-rosa.jpg",
+      "imagen": "https://images.pexels.com/photos/4102835/pexels-photo-4102835.jpeg?auto=compress&cs=tinysrgb&w=640",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -80,7 +80,7 @@
       "precio": 19.99,
       "stock": 6,
       "descripcion": "Osito tejido a mano con acabado suave y detalles bordados.",
-      "imagen": "amigurumi-osito-menta.jpg",
+      "imagen": "https://images.pexels.com/photos/4792086/pexels-photo-4792086.jpeg?auto=compress&cs=tinysrgb&w=640",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -91,7 +91,7 @@
       "precio": 21.0,
       "stock": 5,
       "descripcion": "Figura decorativa tejida a crochet para habitación infantil.",
-      "imagen": "amigurumi-dinosaurio-lavanda.jpg",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Amigurumi_dinosaur.jpg",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -102,7 +102,7 @@
       "precio": 24.75,
       "stock": 4,
       "descripcion": "Bolso artesanal de uso diario con asas resistentes.",
-      "imagen": "bolso-crochet-beige.jpg",
+      "imagen": "https://images.pexels.com/photos/7262477/pexels-photo-7262477.jpeg?auto=compress&cs=tinysrgb&w=640",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -113,7 +113,7 @@
       "precio": 26.5,
       "stock": 3,
       "descripcion": "Bolso tejido a mano con estilo juvenil y delicado.",
-      "imagen": "bolso-crochet-rosa-pastel.jpg",
+      "imagen": "https://images.pexels.com/photos/2557038/pexels-photo-2557038.jpeg?auto=compress&cs=tinysrgb&w=640",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -124,7 +124,7 @@
       "precio": 9.5,
       "stock": 10,
       "descripcion": "Pequeño monedero tejido con diseño floral.",
-      "imagen": "monedero-crochet-flor.jpg",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Crochet_coin_purse.jpg",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -135,7 +135,7 @@
       "precio": 11.25,
       "stock": 7,
       "descripcion": "Juego de 4 portavasos tejidos a mano.",
-      "imagen": "portavasos-crochet-set-x4.jpg",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/5/51/Coasterbox.jpg",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -146,7 +146,7 @@
       "precio": 15.0,
       "stock": 5,
       "descripcion": "Cesta decorativa para organizar accesorios o lanas.",
-      "imagen": "cesta-organizadora-crochet.jpg",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/d/db/Plarn_basket.jpg",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -157,7 +157,7 @@
       "precio": 28.0,
       "stock": 2,
       "descripcion": "Prenda tejida a crochet ligera y fresca.",
-      "imagen": "top-crochet-verano.jpg",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/0/09/Crocheted_top.jpg",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -168,7 +168,7 @@
       "precio": 7.8,
       "stock": 9,
       "descripcion": "Diadema artesanal con motivo de tulipán.",
-      "imagen": "diadema-crochet-tulipan.jpg",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Crochet_Hair_Accessories.jpg",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -179,7 +179,7 @@
       "precio": 4.2,
       "stock": 20,
       "descripcion": "Ovillo de lana acrílica suave para proyectos de crochet.",
-      "imagen": "lana-acrilica-rosa-pastel.jpg",
+      "imagen": "https://images.pexels.com/photos/4792062/pexels-photo-4792062.jpeg?auto=compress&cs=tinysrgb&w=640",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -190,7 +190,7 @@
       "precio": 4.2,
       "stock": 18,
       "descripcion": "Ovillo de lana acrílica color menta.",
-      "imagen": "lana-acrilica-menta.jpg",
+      "imagen": "https://images.pexels.com/photos/1024694/pexels-photo-1024694.jpeg?auto=compress&cs=tinysrgb&w=640",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -201,7 +201,7 @@
       "precio": 4.2,
       "stock": 16,
       "descripcion": "Ovillo de lana acrílica color lavanda.",
-      "imagen": "lana-acrilica-lavanda.jpg",
+      "imagen": "https://images.pexels.com/photos/2767653/pexels-photo-2767653.jpeg?auto=compress&cs=tinysrgb&w=640",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -212,7 +212,7 @@
       "precio": 5.1,
       "stock": 12,
       "descripcion": "Hilo de algodón para prendas y amigurumis.",
-      "imagen": "hilo-de-algodon-crudo.jpg",
+      "imagen": "https://images.pexels.com/photos/15819920/pexels-photo-15819920.jpeg?auto=compress&cs=tinysrgb&w=640",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -223,7 +223,7 @@
       "precio": 5.1,
       "stock": 10,
       "descripcion": "Hilo de algodón color coral, resistente y suave.",
-      "imagen": "hilo-de-algodon-coral.jpg",
+      "imagen": "https://images.pexels.com/photos/7585275/pexels-photo-7585275.jpeg?auto=compress&cs=tinysrgb&w=640",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -234,7 +234,7 @@
       "precio": 19.9,
       "stock": 6,
       "descripcion": "Set de 5 ovillos en tonos pastel surtidos.",
-      "imagen": "pack-lanas-pastel-x5.jpg",
+      "imagen": "https://images.pexels.com/photos/3942923/pexels-photo-3942923.jpeg?auto=compress&cs=tinysrgb&w=640",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -245,7 +245,7 @@
       "precio": 6.3,
       "stock": 8,
       "descripcion": "Ovillo multicolor para proyectos decorativos.",
-      "imagen": "lana-multicolor-fantasia.jpg",
+      "imagen": "https://images.pexels.com/photos/35155839/pexels-photo-35155839.jpeg?auto=compress&cs=tinysrgb&w=640",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -256,7 +256,7 @@
       "precio": 7.4,
       "stock": 7,
       "descripcion": "Trapillo para cestas y bolsos tejidos.",
-      "imagen": "trapillo-suave-beige.jpg",
+      "imagen": "https://candy-yarn.com/cdn/shop/files/TR31-22389-23815-trikolino-7-9mm-s-1.jpg?v=1770284895&width=1946",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -267,7 +267,7 @@
       "precio": 3.9,
       "stock": 14,
       "descripcion": "Ganchillo con mango ergonómico para mayor comodidad.",
-      "imagen": "ganchillo-ergonomico-3-5-mm.jpg",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/2/26/Crochet_hooks.jpg",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -278,7 +278,7 @@
       "precio": 3.9,
       "stock": 14,
       "descripcion": "Ganchillo con mango ergonómico tamaño 4.0 mm.",
-      "imagen": "ganchillo-ergonomico-4-0-mm.jpg",
+      "imagen": "https://images.pexels.com/photos/4792085/pexels-photo-4792085.jpeg?auto=compress&cs=tinysrgb&w=640",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -289,7 +289,7 @@
       "precio": 4.1,
       "stock": 13,
       "descripcion": "Ganchillo ergonómico para lana mediana.",
-      "imagen": "ganchillo-ergonomico-5-0-mm.jpg",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Pencil_Grip_Crochet_Hook.jpg",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -300,7 +300,7 @@
       "precio": 16.5,
       "stock": 5,
       "descripcion": "Juego de agujas de crochet de varios tamaños.",
-      "imagen": "set-de-ganchillos-x9.jpg",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Nice_many_colors_crochet_hooks.jpg",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -311,7 +311,7 @@
       "precio": 5.6,
       "stock": 11,
       "descripcion": "Tijera compacta ideal para remates y costura.",
-      "imagen": "tijera-pequena-de-costura.jpg",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Embroidery_scissors2022.jpg",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -322,7 +322,7 @@
       "precio": 2.8,
       "stock": 18,
       "descripcion": "Agujas para coser y cerrar piezas tejidas.",
-      "imagen": "agujas-laneras-x3.jpg",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Tapestry-needles.jpg",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -333,7 +333,7 @@
       "precio": 6.25,
       "stock": 9,
       "descripcion": "Accesorio para llevar control de vueltas y filas.",
-      "imagen": "contador-de-filas-manual.jpg",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/0/06/Hand_tally_and_knitting_row_counter_007.jpg",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -344,7 +344,7 @@
       "precio": 4.7,
       "stock": 8,
       "descripcion": "Regla con medidor de agujas y muestras.",
-      "imagen": "regla-medidora-para-ganchillos.jpg",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/a/af/Hookgauge.jpg",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -355,7 +355,7 @@
       "precio": 8.9,
       "stock": 7,
       "descripcion": "Organizador textil para agujas y herramientas.",
-      "imagen": "estuche-para-ganchillos.jpg",
+      "imagen": "https://www.katia.com/files/art/7491/articulo-katia-100-you-zipper-crochet-hook-case-7491-a-c-02-katia-n.jpg",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -366,7 +366,7 @@
       "precio": 3.75,
       "stock": 15,
       "descripcion": "Marcadores de punto plásticos para crochet.",
-      "imagen": "marcadores-de-punto-x20.jpg",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/0/06/Crochetstitchmarkers.jpg",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -377,7 +377,7 @@
       "precio": 4.2,
       "stock": 12,
       "descripcion": "Marcadores con diseño de corazón en colores surtidos.",
-      "imagen": "marcadores-de-punto-corazon-x20.jpg",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/8/84/Crochet-stitch-markers.jpg",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -388,7 +388,7 @@
       "precio": 5.8,
       "stock": 10,
       "descripcion": "Set de ojos de seguridad para amigurumis.",
-      "imagen": "ojos-de-seguridad-x50.jpg",
+      "imagen": "https://img.ltwebstatic.com/v4/j/spmp/2025/11/25/d4/17640623920cd8d0097e51edc73dc54363def19851_thumbnail_900x.webp",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -399,7 +399,7 @@
       "precio": 6.9,
       "stock": 9,
       "descripcion": "Relleno para muñecos y cojines tejidos.",
-      "imagen": "relleno-siliconado-250g.jpg",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/2/27/Polyfill.jpg",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -410,7 +410,7 @@
       "precio": 3.6,
       "stock": 14,
       "descripcion": "Botones decorativos para prendas y accesorios.",
-      "imagen": "botones-decorativos-x12.jpg",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Vintagesewingbuttons.jpg",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -421,7 +421,7 @@
       "precio": 4.5,
       "stock": 11,
       "descripcion": "Etiquetas decorativas para productos terminados.",
-      "imagen": "etiquetas-handmade-x10.jpg",
+      "imagen": "https://images.pexels.com/photos/7966930/pexels-photo-7966930.jpeg?auto=compress&cs=tinysrgb&w=640",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -432,7 +432,7 @@
       "precio": 7.95,
       "stock": 6,
       "descripcion": "Base rígida para bolsos tejidos a crochet.",
-      "imagen": "base-de-bolso-de-madera.jpg",
+      "imagen": "https://www.cliths.com/cdn/shop/files/81iirBqMhnL._SL1500.jpg?v=1755506278",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },
@@ -443,7 +443,7 @@
       "precio": 4.85,
       "stock": 8,
       "descripcion": "Aros decorativos y funcionales para bolsos o sonajeros.",
-      "imagen": "anillos-de-madera-x6.jpg",
+      "imagen": "https://images.pexels.com/photos/27650512/pexels-photo-27650512.jpeg?auto=compress&cs=tinysrgb&w=640",
       "estado": "activo",
       "reservadoParaEmprendimiento": false
     },

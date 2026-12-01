@@ -1,27 +1,30 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Web de Crochet | Inicio</title>
+
     <link rel="stylesheet" href="css/estilos.css">
     <link rel="stylesheet" href="css/responsive.css">
-    <title>Tienda Web de Crochet | Inicio</title>
+    <link rel="stylesheet" href="css/presentacion.css?v=1.4">
+    <link rel="stylesheet" href="css/inicio.css?v=1.4">
+
+    <script src="js/inicio.js?v=1.4" defer></script>
 </head>
 
-<body>
+<body class="fondo-floral pagina-inicio">
 
-    <!-- Encabezado y navegación -->
     <header>
-
-        <div class="marca">
+        <a class="marca" href="index.html" aria-label="Volver al inicio">
             <span>Logo</span>
             <h1>Tienda Web de Crochet</h1>
-        </div>
+        </a>
 
-        <nav>
+        <nav aria-label="Navegación principal">
             <ul>
-                <li><a href="index.html">Inicio</a></li>
+                <li><a href="index.html" aria-current="page">Inicio</a></li>
                 <li><a href="catalogo.html">Catálogo</a></li>
                 <li><a href="carrito.html">Carrito</a></li>
                 <li><a href="nosotros.html">Nosotros</a></li>
@@ -29,107 +32,132 @@
                 <li><a href="registrarse.html">Registrarse</a></li>
             </ul>
         </nav>
-
     </header>
 
-    <!-- Contenido principal -->
     <main>
-
-        <!-- Sección de bienvenida -->
         <section class="bienvenida">
+            <div class="bienvenida-contenido">
+                <h2>Todo para crear con crochet</h2>
+                <p>
+                    Descubre piezas artesanales, materiales, herramientas y accesorios
+                    pensados para convertir cada idea en una labor delicada, cálida y memorable.
+                </p>
+                <a href="catalogo.html">Ver productos</a>
+            </div>
 
-            <h2>Todo para crear con crochet</h2>
-
-            <p>
-                Descubre piezas artesanales, materiales,
-                herramientas y accesorios para tus proyectos.
-            </p>
-
-            <a href="catalogo.html">Ver productos</a>
-
+            <div class="bienvenida-imagen">
+                <img src="https://images.pexels.com/photos/7585792/pexels-photo-7585792.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                     alt="Manos tejiendo crochet con hilo y aguja">
+            </div>
         </section>
 
-        <!-- Categorías de productos -->
         <section class="categorias">
-
             <h2>Explora por categoría</h2>
 
             <div class="contenedor-categorias">
-
                 <article class="tarjeta-categoria">
-
                     <div class="imagen-categoria">
-                        Imagen de categoría
+                        <img src="https://images.pexels.com/photos/4102835/pexels-photo-4102835.jpeg?auto=compress&cs=tinysrgb&w=900"
+                             alt="Referencia visual de productos artesanales de crochet">
                     </div>
-
                     <h3>Productos artesanales</h3>
-
+                    <p>Piezas hechas a mano con ternura, detalle y color pastel.</p>
                     <a href="catalogo.html">Ver categoría</a>
-
                 </article>
 
                 <article class="tarjeta-categoria">
-
                     <div class="imagen-categoria">
-                        Imagen de categoría
+                        <img src="https://images.pexels.com/photos/4792062/pexels-photo-4792062.jpeg?auto=compress&cs=tinysrgb&w=900"
+                             alt="Ovillos de lana e hilo para crochet">
                     </div>
-
                     <h3>Hilos y lanas</h3>
-
+                    <p>Texturas, tonos y fibras para dar vida a cada puntada.</p>
                     <a href="catalogo.html">Ver categoría</a>
-
                 </article>
 
                 <article class="tarjeta-categoria">
-
                     <div class="imagen-categoria">
-                        Imagen de categoría
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Nice_many_colors_crochet_hooks.jpg"
+                             alt="Herramientas para tejido crochet">
                     </div>
-
                     <h3>Herramientas</h3>
-
+                    <p>Ganchillos y recursos esenciales para trabajar con precisión.</p>
                     <a href="catalogo.html">Ver categoría</a>
-
                 </article>
 
                 <article class="tarjeta-categoria">
-
                     <div class="imagen-categoria">
-                        Imagen de categoría
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/0/06/Crochetstitchmarkers.jpg"
+                             alt="Accesorios para crochet">
                     </div>
-
                     <h3>Accesorios</h3>
-
+                    <p>Detalles complementarios que embellecen y facilitan el proceso.</p>
                     <a href="catalogo.html">Ver categoría</a>
-
                 </article>
-
             </div>
-
         </section>
 
-        <!-- Información para visitantes -->
-        <section class="aviso">
-
-            <p>
-                Consulta el catálogo sin iniciar sesión.
-                Para confirmar una compra simulada,
-                crea tu cuenta o inicia sesión.
+        <section class="bloque-home artesanias-home">
+            <span class="eyebrow">Artesanías</span>
+            <h2 class="titulo-seccion">Donde el hilo se vuelve forma, recuerdo y belleza</h2>
+            <p class="descripcion-poetica">
+                Cada artesanía nos recuerda que la belleza nace despacio, puntada a puntada,
+                como si el tiempo se detuviera para dejar hablar a las manos.
+                Aquí el crochet no es solo una técnica: es una manera de abrazar
+                la delicadeza, transformar lo simple en entrañable y convertir
+                la creatividad en piezas con alma propia.
             </p>
 
+            <div class="panel carrusel-artesanal">
+                <div class="controles-carrusel">
+                    <button type="button" id="pausarCarrusel" hidden aria-pressed="false">Pausar carrusel</button>
+                </div>
+                <div class="carrusel-ventana" tabindex="0" aria-label="Carrusel de artesanías">
+                    <div class="carrusel-pista" id="pistaArtesanias"></div>
+                </div>
+
+                <p class="aviso" id="estadoCarrusel">Cargando artesanías destacadas...</p>
+            </div>
         </section>
 
+        <section class="bloque-home crecimiento-profesional">
+            <article class="panel">
+                <span class="eyebrow">Crecimiento profesional</span>
+                <h3>Razones para usar nuestra tienda</h3>
+                <p>
+                    Esta propuesta académica no solo muestra productos; también
+                    representa una experiencia pensada para inspirar, orientar y acompañar
+                    a quienes desean aprender, crear o perfeccionar su trabajo artesanal.
+                </p>
+
+                <ul class="lista-razones">
+                    <li>Catálogo organizado por categorías para ubicar cada recurso con facilidad.</li>
+                    <li>Presentación clara de productos, precios y descripciones ilustrativas.</li>
+                    <li>Inspiración visual para nuevos proyectos de crochet y tejido creativo.</li>
+                    <li>Experiencia amigable para principiantes, estudiantes y personas aficionadas.</li>
+                    <li>Base ideal para futuras mejoras académicas en usabilidad, diseño y desarrollo web.</li>
+                </ul>
+            </article>
+
+            <article class="panel panel-imagen imagen-crecimiento">
+                <img src="https://images.pexels.com/photos/7585259/pexels-photo-7585259.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                     alt="Mujer tejiendo crochet sentada en una mesa">
+            </article>
+        </section>
+
+        <section class="aviso">
+            <p>
+                Consulta el catálogo sin iniciar sesión.
+                Para confirmar una compra simulada, crea tu cuenta o inicia sesión.
+            </p>
+        </section>
     </main>
 
-    <!-- Pie de página -->
     <footer>
-
         <p>Tienda Web de Crochet</p>
-
         <p>Proyecto de Desarrollo de Software IV y V</p>
-
-        <p>Todos los derechos reservados.</p>
-
+        <p>Demostración educativa · Fotografías ilustrativas</p>
+        <p><a href="creditos-imagenes.html">Créditos del catálogo</a> · Fotografías editoriales: <a href="https://www.pexels.com/photo/crop-craftswoman-with-hook-and-crocheted-textile-at-home-7585792/">Miriam Alonso / Pexels</a> (<a href="https://www.pexels.com/photo/a-woman-crocheting-7585259/">crecimiento profesional</a>)</p>
     </footer>
 
 </body>

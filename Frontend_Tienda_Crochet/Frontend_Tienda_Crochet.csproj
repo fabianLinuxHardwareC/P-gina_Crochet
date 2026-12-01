@@ -11,7 +11,6 @@
     <Folder Include="wwwroot\img\equipo\" />
     <Folder Include="wwwroot\img\general\" />
     <Folder Include="wwwroot\img\productos\" />
-    <Folder Include="wwwroot\js\" />
   </ItemGroup>
 
 </Project>

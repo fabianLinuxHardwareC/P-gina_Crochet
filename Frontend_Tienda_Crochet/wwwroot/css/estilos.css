@@ -560,3 +560,81 @@ img {
     border-radius: 6px;
     object-fit: contain;
 }
+
+/* =========================
+   Ajustes reutilizables
+   ========================= */
+
+.marca {
+    text-decoration: none;
+    color: inherit;
+}
+
+    .marca:hover {
+        text-decoration: none;
+        opacity: 0.96;
+    }
+
+    .marca:focus-visible {
+        outline: 3px solid var(--lavanda);
+        outline-offset: 4px;
+        border-radius: 12px;
+    }
+
+.fondo-floral {
+    background-image: linear-gradient(rgba(255, 248, 245, 0.94), rgba(255, 248, 245, 0.94)), url("https://images.pexels.com/photos/8750506/pexels-photo-8750506.jpeg?auto=compress&cs=tinysrgb&w=1600");
+    background-size: 780px;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+.imagen-categoria img,
+.imagen-negocio img,
+.imagen-editorial img,
+.imagen-seccion img,
+.imagen-lateral img,
+.imagen-crecimiento img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.eyebrow {
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background-color: var(--lavanda);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+}
+
+.titulo-seccion {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(28px, 4vw, 42px);
+    margin-bottom: 14px;
+}
+
+.texto-intro {
+    max-width: 760px;
+    font-size: 17px;
+}
+
+.panel-imagen {
+    overflow: hidden;
+    padding: 0;
+}
+
+.lista-razones,
+.lista-enfoque {
+    margin: 0;
+    padding-left: 22px;
+}
+
+    .lista-razones li,
+    .lista-enfoque li {
+        margin-bottom: 10px;
+    }

@@ -1,0 +1,98 @@
+/* Nosotros: composición editorial intercalada, versión 1.4. */
+.pagina-nosotros-contenido .encabezado-pagina {
+    margin-bottom: 30px;
+    padding: clamp(20px, 3vw, 38px);
+    background: rgba(255,255,255,0.94);
+    border: 1px solid var(--borde);
+    border-radius: 18px;
+}
+.pagina-nosotros-contenido .encabezado-pagina p { margin-bottom: 0; }
+.presentacion-nosotros, .bloque-intercalado {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(16px, 2vw, 28px);
+    align-items: stretch;
+    margin: 0 0 28px;
+}
+.bloque-intercalado.invertido .panel-texto { order: 2; }
+.bloque-intercalado.invertido .panel-media { order: 1; }
+.pagina-nosotros-contenido .panel {
+    padding: clamp(18px, 2.6vw, 30px);
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(89,70,94,0.06);
+    min-width: 0;
+}
+.pagina-nosotros-contenido .panel h3 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(23px, 2.2vw, 30px);
+    margin-bottom: 16px;
+}
+.panel-texto p:last-child { margin-bottom: 0; }
+.bloque-intercalado .panel-texto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.pagina-nosotros-contenido .panel-media {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 12px;
+    margin: 0;
+}
+.foto-editorial {
+    width: 100%;
+    display: grid;
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+    aspect-ratio: 3 / 2;
+    place-items: center;
+    background-color: var(--marco-foto);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    padding: 8px;
+    overflow: hidden;
+}
+.foto-editorial img {
+    display: block;
+    width: 100%; height: 100%; min-width: 0; min-height: 0;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 7px;
+}
+.foto-negocio { aspect-ratio: 16 / 9; margin-bottom: 18px; }
+.panel-media figcaption { font-size: 12px; padding: 9px 4px 2px; text-align: center; }
+.tarjetas-desarrolladores { display: grid; gap: 12px; }
+.tarjeta-persona {
+    display: grid;
+    grid-template-columns: 62px minmax(0, 1fr);
+    gap: 14px;
+    align-items: center;
+    padding: 14px;
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    background: #fffafc;
+}
+.retrato-persona {
+    width: 62px; height: 62px;
+    background: var(--rosa);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    overflow: hidden;
+}
+.tarjeta-persona h4 { margin: 0 0 6px; font-size: 17px; }
+.tarjeta-persona p { margin: 0; font-size: 15px; }
+.nota-equipo { margin: 18px 0 0; font-size: 14px; }
+.tarjeta-persona.reservada { border-style: dashed; grid-template-columns: 90px minmax(0, 1fr); }
+.foto-artista { width: 90px; height: 90px; font-size: 12px; padding: 8px; }
+.retrato-persona img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 760px) {
+    .presentacion-nosotros, .bloque-intercalado { grid-template-columns: minmax(0, 1fr); margin-bottom: 22px; }
+    .bloque-intercalado.invertido .panel-texto, .bloque-intercalado.invertido .panel-media { order: initial; }
+}
+@media (max-width: 360px) {
+    .tarjeta-persona, .tarjeta-persona.reservada { grid-template-columns: minmax(0, 1fr); }
+}

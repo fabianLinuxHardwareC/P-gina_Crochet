@@ -3,64 +3,143 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros | Tienda Web de Crochet</title>
+
     <link rel="stylesheet" href="css/estilos.css">
     <link rel="stylesheet" href="css/responsive.css">
-    <title>Nosotros | Tienda Web de Crochet</title>
+    <link rel="stylesheet" href="css/presentacion.css?v=1.4">
+    <link rel="stylesheet" href="css/nosotros.css?v=1.4">
 </head>
-    <body>
-        <!-- Encabezado y navegación -->
-        <header>
-            <div class="marca">
-                <span>Logo</span>
-                <h1>Tienda Web de Crochet</h1>
-            </div>
-            <nav aria-label="Navegación principal">
-                <ul>
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="catalogo.html">Catálogo</a></li>
-                    <li><a href="carrito.html">Carrito</a></li>
-                    <li><a href="nosotros.html" aria-current="page">Nosotros</a></li>
-                    <li><a href="soporte.html">Soporte</a></li>
-                    <li><a href="registrarse.html">Registrarse</a></li>
-                </ul>
-            </nav>
-        </header>
 
-        <!-- Contenido principal -->
-        <main>
-            <h2>Nosotros</h2>
-            <div class="dos-columnas">
-                <section class="panel">
-                    <h3>Sobre el negocio</h3>
-                    <div class="imagen-negocio">Imagen del negocio</div>
-                    <p>Tienda Web de Crochet es una propuesta académica orientada a la comercialización de productos relacionados con el crochet.</p>
-                    <p>Ofrecemos piezas artesanales, hilos y lanas, herramientas y accesorios para tejedoras.</p>
-                    <p>Nuestro propósito es facilitar la consulta y selección de productos mediante una experiencia web sencilla e intuitiva.</p>
-                </section>
-                <section class="panel">
-                    <h3>Sobre los desarrolladores</h3>
-                    <article class="integrante">
-                        <div class="foto-integrante">Foto</div>
-                        <h4>Fabián Ferrer</h4>
-                        <p>Coordinación, documentación y desarrollo Frontend: HTML, CSS y JavaScript.</p>
-                    </article>
-                    <article class="integrante">
-                        <div class="foto-integrante">Foto</div>
-                        <h4>Reynaldo Gonzales</h4>
-                        <p>Base de datos y acceso a datos con SQL Server.</p>
-                    </article>
-                    <article class="integrante">
-                        <div class="foto-integrante">Foto</div>
-                        <h4>Alvin Nuñez</h4>
-                        <p>Desarrollo funcional, C# y APIs REST.</p>
-                    </article>
-                </section>
-            </div>
-        </main>
+<body class="fondo-floral pagina-nosotros">
 
-        <footer>
-            <p>Tienda Web de Crochet · Datos ilustrativos</p>
-            <p>Proyecto de Desarrollo de Software IV y V</p>
-        </footer>
-    </body>
+    <header>
+        <a class="marca" href="index.html" aria-label="Volver al inicio">
+            <span>Logo</span>
+            <h1>Tienda Web de Crochet</h1>
+        </a>
+
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="carrito.html">Carrito</a></li>
+                <li><a href="nosotros.html" aria-current="page">Nosotros</a></li>
+                <li><a href="soporte.html">Soporte</a></li>
+                <li><a href="registrarse.html">Registrarse</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="pagina-nosotros-contenido">
+        <section class="encabezado-pagina" aria-labelledby="tituloNosotros">
+            <span class="eyebrow">Nosotros</span>
+            <h2 class="titulo-seccion" id="tituloNosotros">Un proyecto tejido con dedicación</h2>
+            <p class="texto-intro">Entre hilos, ideas y creatividad, nuestro proyecto académico explora cómo una vitrina digital puede acercar el arte del crochet a nuevas personas.</p>
+        </section>
+        <div class="presentacion-nosotros">
+            <section class="panel panel-texto" aria-labelledby="tituloNegocio">
+                <h3 id="tituloNegocio">Sobre el negocio</h3>
+                <div class="foto-editorial foto-negocio">
+                    <img src="https://images.pexels.com/photos/7262477/pexels-photo-7262477.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100" alt="Bolso de crochet, referencia de una pieza artesanal" decoding="async" referrerpolicy="no-referrer">
+                </div>
+                <p>Tienda Web de Crochet es una propuesta académica que presenta una selección ilustrativa de piezas artesanales, hilos, lanas, herramientas y accesorios.</p>
+                <p>Buscamos ofrecer una navegación cercana, elegante y sencilla que permita descubrir el valor de lo hecho a mano. La plataforma es una demostración educativa y no realiza ventas reales.</p>
+            </section>
+            <section class="panel panel-texto" aria-labelledby="tituloEquipo">
+                <h3 id="tituloEquipo">Sobre los desarrolladores</h3>
+                <p>Un equipo que reúne diseño, datos y desarrollo de software para dar vida a esta propuesta.</p>
+                <div class="tarjetas-desarrolladores">
+                    <article class="tarjeta-persona">
+                        <div class="retrato-persona" aria-hidden="true">FF</div>
+                        <div><h4>Fabián Ferrer</h4><p>Coordinación, documentación y desarrollo Frontend: HTML, CSS y JavaScript.</p></div>
+                    </article>
+                    <article class="tarjeta-persona">
+                        <div class="retrato-persona" aria-hidden="true">RG</div>
+                        <div><h4>Reynaldo Gonzales</h4><p>Base de datos y acceso a datos con SQL Server.</p></div>
+                    </article>
+                    <article class="tarjeta-persona">
+                        <div class="retrato-persona" aria-hidden="true">AN</div>
+                        <div><h4>Alvin Nuñez</h4><p>Desarrollo funcional, C# y APIs REST.</p></div>
+                    </article>
+                </div>
+                <p class="nota-equipo">Proyecto de Desarrollo de Software IV y V · Universidad Tecnológica de Panamá.</p>
+            </section>
+        </div>
+
+        <section class="bloque-intercalado invertido" aria-labelledby="tituloBloque1">
+            <div class="panel panel-texto">
+                <h3 id="tituloBloque1">Misión</h3>
+                <p>Acercar el universo del crochet a quienes desean descubrirlo, mediante una experiencia digital clara y acogedora que inspire creatividad y facilite la consulta de productos, materiales y herramientas.</p>
+            </div>
+            <figure class="panel panel-media">
+                <div class="foto-editorial">
+                    <img src="https://images.pexels.com/photos/7585792/pexels-photo-7585792.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100" alt="Manos trabajando una pieza de crochet" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+                </div>
+                <figcaption><a href="https://www.pexels.com/photo/crop-craftswoman-with-hook-and-crocheted-textile-at-home-7585792/">Fotografía ilustrativa · Pexels</a></figcaption>
+            </figure>
+        </section>
+
+        <section class="bloque-intercalado" aria-labelledby="tituloBloque2">
+            <div class="panel panel-texto">
+                <h3 id="tituloBloque2">Visión</h3>
+                <p>Construir una propuesta académica que destaque por su sensibilidad artesanal, su organización y su evolución tecnológica. Aspiramos a que sea una base para futuras experiencias digitales que valoren las creaciones hechas a mano.</p>
+            </div>
+            <figure class="panel panel-media">
+                <div class="foto-editorial">
+                    <img src="https://images.pexels.com/photos/4792062/pexels-photo-4792062.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100" alt="Ovillo de lana y ganchillo" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+                </div>
+                <figcaption><a href="https://www.pexels.com/photo/4792062/">Fotografía ilustrativa · Pexels</a></figcaption>
+            </figure>
+        </section>
+
+        <section class="bloque-intercalado invertido" aria-labelledby="tituloBloque3">
+            <div class="panel panel-texto">
+                <h3 id="tituloBloque3">¿A quiénes va dirigido?</h3>
+                <p>A quienes comienzan a tejer, a las personas que perfeccionan su técnica, a las artesanas y emprendedoras que buscan inspiración, y a quienes disfrutan descubriendo piezas hechas a mano. También a estudiantes interesados en explorar el diseño de una tienda digital.</p>
+            </div>
+            <figure class="panel panel-media">
+                <div class="foto-editorial">
+                    <img src="https://images.pexels.com/photos/7585259/pexels-photo-7585259.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100" alt="Mujer tejiendo crochet en una mesa" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+                </div>
+                <figcaption><a href="https://www.pexels.com/photo/a-woman-crocheting-7585259/">Fotografía ilustrativa · Pexels</a></figcaption>
+            </figure>
+        </section>
+
+        <section class="bloque-intercalado" aria-labelledby="tituloBloque4">
+            <div class="panel panel-texto">
+                <h3 id="tituloBloque4">Oportunidades</h3>
+                <p>Queremos mostrar cómo una vitrina digital puede dar visibilidad al trabajo artesanal, inspirar nuevos proyectos y ayudar a organizar materiales e ideas. A nivel académico, este proyecto permite aplicar diseño web, consumo de APIs y gestión de información de manera integrada.</p>
+            </div>
+            <figure class="panel panel-media">
+                <div class="foto-editorial">
+                    <img src="https://images.pexels.com/photos/7585571/pexels-photo-7585571.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100" alt="Hilo y manos creando una pieza" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+                </div>
+                <figcaption><a href="https://www.pexels.com/photo/thread-in-female-hands-7585571/">Fotografía ilustrativa · Pexels</a></figcaption>
+            </figure>
+        </section>
+
+        <section class="bloque-intercalado invertido" aria-labelledby="tituloArtistas">
+            <div class="panel panel-texto">
+                <h3 id="tituloArtistas">Nuestros artistas</h3>
+                <p>Detrás de cada puntada hay una historia de paciencia, cuidado e imaginación. Este espacio está dedicado al talento artesanal y al emprendimiento familiar que inspira nuestro catálogo.</p>
+                <article class="tarjeta-persona reservada">
+                    <div class="retrato-persona foto-artista" id="fotoArtesana">Foto próximamente</div>
+                    <div><h4>Artesana invitada</h4><p>Emprendimiento familiar de crochet. Fotografía y presentación personal pendientes de incorporar.</p></div>
+                </article>
+            </div>
+            <figure class="panel panel-media">
+                <div class="foto-editorial">
+                    <img src="https://images.pexels.com/photos/7585579/pexels-photo-7585579.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100" alt="Detalle de unas manos creando crochet; fotografía ilustrativa, no de la artesana" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+                </div>
+                <figcaption><a href="https://www.pexels.com/photo/close-up-of-woman-crocheting-7585579/">Fotografía ilustrativa · Miriam Alonso / Pexels</a></figcaption>
+            </figure>
+        </section>
+    </main>
+    <footer>
+        <p>Tienda Web de Crochet · Demostración educativa</p>
+        <p>Proyecto de Desarrollo de Software IV y V</p>
+        <p><a href="creditos-imagenes.html">Créditos del catálogo</a> · <a href="https://www.pexels.com/license/">Licencia de fotografías editoriales (Pexels)</a></p>
+    </footer>
+</body>
 </html>

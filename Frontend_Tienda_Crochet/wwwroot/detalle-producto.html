@@ -6,6 +6,9 @@
     <link rel="stylesheet" href="css/estilos.css">
     <link rel="stylesheet" href="css/responsive.css">
 
+    <link rel="stylesheet" href="css/catalogo.css">
+    <link rel="stylesheet" href="css/detalle-producto.css">
+    <script src="js/detalleProducto.js" defer></script>
     <title>Detalle de producto | Tienda Web de Crochet</title>
 </head>
     <body>
@@ -27,38 +30,61 @@
             </nav>
         </header>
 
-        <!-- Contenido principal -->
-        <main>
+        <!-- Contenido principal: los datos se cargan desde productos.json. -->
+        <main class="pagina-detalle">
+            <a class="enlace-regreso" href="catalogo.html">&larr; Volver al catálogo</a>
             <h2>Detalle de producto</h2>
-            <div class="dos-columnas">
-                <section class="panel">
-                    <h3>Ovillo de lana</h3>
-                    <div class="imagen-producto">Imagen del producto</div>
-                    <p>Hilos y lanas</p>
-                    <p>Ovillo de lana para proyectos de tejido y crochet.</p>
+
+            <div class="panel estado-detalle" id="estadoDetalle">
+                <p id="mensajeDetalle" role="status">Cargando producto…</p>
+                <button type="button" id="reintentarDetalle" hidden>Reintentar</button>
+            </div>
+            <noscript><p class="aviso">Activa JavaScript para consultar el detalle del producto.</p></noscript>
+
+            <div class="dos-columnas detalle-producto" id="detalleProducto" hidden>
+                <section class="panel panel-fotografia" aria-label="Fotografía del producto">
+                    <div class="imagen-producto imagen-detalle" id="imagenProducto">Imagen no disponible</div>
+                    <p class="nota-fotografia">Fotografía ilustrativa. El color, modelo o cantidad pueden diferir de la descripción.</p>
                 </section>
-                <section class="panel">
-                    <h3>Información del producto</h3>
-                    <p class="precio">B/. 5.00 por unidad</p>
-                    <p>10 unidades disponibles</p>
-                    <div class="campo">
-                        <label for="cantidad">Cantidad</label>
-                        <input type="number" id="cantidad" name="cantidad" min="1" max="10" step="1" value="3" required>
+                <section class="panel panel-informacion" aria-labelledby="nombreProducto">
+                    <p class="categoria-detalle" id="categoriaProducto"></p>
+                    <h3 id="nombreProducto"></h3>
+                    <p class="precio-detalle"><strong id="precioProducto"></strong> <span>por unidad</span></p>
+                    <p class="estado-stock" id="stockProducto"></p>
+                    <div class="descripcion-detalle">
+                        <h4>Descripción</h4>
+                        <p id="descripcionProducto"></p>
                     </div>
-                    <div class="acciones">
-                        <button type="button" id="agregarCarrito">Agregar al carrito</button>
+                    <div class="campo campo-cantidad">
+                        <label for="cantidad">Cantidad</label>
+                        <input type="number" id="cantidad" name="cantidad" min="1" step="1" value="1" required disabled aria-describedby="notaCantidad">
+                        <p class="nota-cantidad" id="notaCantidad"></p>
+                    </div>
+                    <div class="acciones acciones-detalle">
+                        <button type="button" id="agregarCarrito" disabled aria-describedby="notaCarrito">Agregar al carrito</button>
                         <a class="boton" href="carrito.html">Ver carrito</a>
                     </div>
-                    <p class="aviso">Selecciona una cantidad entera positiva que no supere las existencias.</p>
-                    <p class="mensaje" id="mensaje" role="status" hidden></p>
-                    <a class="boton" href="catalogo.html">Volver al catálogo</a>
+                    <p class="aviso nota-carrito" id="notaCarrito">La función de agregar al carrito se habilitará en la siguiente etapa del proyecto.</p>
                 </section>
             </div>
+
+            <!-- Recomendaciones de la misma categoría, sin repetir el producto actual. -->
+            <section class="productos-similares" id="seccionSimilares" aria-labelledby="tituloSimilares" hidden>
+                <div class="encabezado-similares">
+                    <div>
+                        <h2 id="tituloSimilares">Productos similares</h2>
+                        <p>Explora otros productos de esta categoría.</p>
+                    </div>
+                    <a href="catalogo.html">Ver todo el catálogo &rarr;</a>
+                </div>
+                <div class="contenedor-productos" id="listaSimilares"></div>
+            </section>
         </main>
 
         <footer>
             <p>Tienda Web de Crochet · Datos ilustrativos</p>
             <p>Proyecto de Desarrollo de Software IV y V</p>
+            <p><a href="creditos-imagenes.html">Créditos de fotografías</a></p>
         </footer>
     </body>
 </html>
