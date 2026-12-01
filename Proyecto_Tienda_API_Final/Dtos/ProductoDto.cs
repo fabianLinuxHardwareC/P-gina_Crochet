@@ -1,11 +1,13 @@
-﻿namespace Proyecto_Tienda_API_Final.Dtos;
+﻿using Microsoft.EntityFrameworkCore;
+
+namespace Proyecto_Tienda_API_Final.Dtos;
 
 // Datos de un producto del catálogo.
 public record ProductoDto(
     int Id,
     string Nombre,
     string Descripcion,
-    decimal Precio,
+    [property: Precision(10, 2)] decimal Precio,
     int Stock,
     string Imagen,
     int CategoriaId,
