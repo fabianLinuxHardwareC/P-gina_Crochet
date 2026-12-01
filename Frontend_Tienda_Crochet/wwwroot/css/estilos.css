@@ -7,6 +7,7 @@
     --texto: #59465E;
     --blanco: #FFFFFF;
     --borde: #E2D6DF;
+    --opacidad-floral: 0.14;
 }
 
 /* Configuración general */
@@ -20,6 +21,15 @@ body {
     display: flex;
     flex-direction: column;
     background-color: var(--fondo);
+    /* Fondo floral global. La capa crema protege la legibilidad sin
+       reducir la opacidad del contenido. Imagen original del proyecto. */
+    background-image:
+        linear-gradient(rgba(255, 248, 245, calc(1 - var(--opacidad-floral))),
+                        rgba(255, 248, 245, calc(1 - var(--opacidad-floral)))),
+        url("../img/general/fondo-floral.png");
+    background-size: 100% 100%, 612px 408px;
+    background-repeat: no-repeat, repeat;
+    background-position: top left;
     color: var(--texto);
     font-family: Arial, Helvetica, sans-serif;
     font-size: 16px;
@@ -581,13 +591,6 @@ img {
         border-radius: 12px;
     }
 
-.fondo-floral {
-    background-image: linear-gradient(rgba(255, 248, 245, 0.94), rgba(255, 248, 245, 0.94)), url("https://images.pexels.com/photos/8750506/pexels-photo-8750506.jpeg?auto=compress&cs=tinysrgb&w=1600");
-    background-size: 780px;
-    background-attachment: fixed;
-    background-position: center;
-}
-
 .imagen-categoria img,
 .imagen-negocio img,
 .imagen-editorial img,
@@ -638,3 +641,15 @@ img {
     .lista-enfoque li {
         margin-bottom: 10px;
     }
+
+/* Encabezado y pie sólidos: las flores solo quedan detrás del contenido. */
+body > header, body > footer { flex-shrink: 0; }
+header a.marca, header a.marca:visited, header a.marca:hover {
+    color: var(--texto);
+    text-decoration: none;
+}
+header a.marca:focus-visible {
+    outline: 3px solid var(--texto);
+    outline-offset: 5px;
+    border-radius: 8px;
+}

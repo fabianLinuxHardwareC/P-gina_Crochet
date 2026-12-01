@@ -1,4 +1,4 @@
-/* Nosotros: composición editorial intercalada, versión 1.4. */
+/* Nosotros: composición editorial intercalada, versión 1.5. */
 .pagina-nosotros-contenido .encabezado-pagina {
     margin-bottom: 30px;
     padding: clamp(20px, 3vw, 38px);
@@ -96,3 +96,26 @@
 @media (max-width: 360px) {
     .tarjeta-persona, .tarjeta-persona.reservada { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Accesos a las secciones: visibles al comienzo de Nosotros. */
+.indice-nosotros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 24px;
+}
+.indice-nosotros a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: 1px solid var(--borde);
+    background: var(--lavanda);
+    color: var(--texto);
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.indice-nosotros a:hover { background: var(--texto); color: var(--blanco); }
+.pagina-nosotros-contenido h3[id] { scroll-margin-top: 20px; }

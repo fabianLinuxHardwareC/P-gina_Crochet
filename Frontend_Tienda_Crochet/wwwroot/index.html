@@ -4,30 +4,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tienda Web de Crochet | Inicio</title>
+    <title>Crochet Paradise | Inicio</title>
 
-    <link rel="stylesheet" href="css/estilos.css">
-    <link rel="stylesheet" href="css/responsive.css">
-    <link rel="stylesheet" href="css/presentacion.css?v=1.4">
-    <link rel="stylesheet" href="css/inicio.css?v=1.4">
+    <link rel="stylesheet" href="css/estilos.css?v=1.6">
+    <link rel="stylesheet" href="css/responsive.css?v=1.6">
+    <link rel="stylesheet" href="css/presentacion.css?v=1.6">
+    <link rel="stylesheet" href="css/inicio.css?v=1.6">
 
-    <script src="js/inicio.js?v=1.4" defer></script>
+    <script src="js/inicio.js?v=1.6" defer></script>
+    <script src="js/animaciones.js?v=1.6" defer></script>
+    <link rel="stylesheet" href="css/identidad.css?v=1.6">
 </head>
 
 <body class="fondo-floral pagina-inicio">
 
     <header>
-        <a class="marca" href="index.html" aria-label="Volver al inicio">
-            <span>Logo</span>
-            <h1>Tienda Web de Crochet</h1>
-        </a>
+        <a class="marca" href="index.html" aria-label="Crochet Paradise, volver al inicio"><img class="logo-tienda" src="img/general/logo-crochet-paradise.svg" alt="Crochet Paradise" width="285" height="100"></a>
 
         <nav aria-label="Navegación principal">
             <ul>
                 <li><a href="index.html" aria-current="page">Inicio</a></li>
                 <li><a href="catalogo.html">Catálogo</a></li>
                 <li><a href="carrito.html">Carrito</a></li>
-                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="nosotros.html?v=1.6">Nosotros</a></li>
                 <li><a href="soporte.html">Soporte</a></li>
                 <li><a href="registrarse.html">Registrarse</a></li>
             </ul>
@@ -62,7 +61,7 @@
                     </div>
                     <h3>Productos artesanales</h3>
                     <p>Piezas hechas a mano con ternura, detalle y color pastel.</p>
-                    <a href="catalogo.html">Ver categoría</a>
+                    <a href="catalogo.html?categoria=CAT01">Ver categoría</a>
                 </article>
 
                 <article class="tarjeta-categoria">
@@ -72,7 +71,7 @@
                     </div>
                     <h3>Hilos y lanas</h3>
                     <p>Texturas, tonos y fibras para dar vida a cada puntada.</p>
-                    <a href="catalogo.html">Ver categoría</a>
+                    <a href="catalogo.html?categoria=CAT02">Ver categoría</a>
                 </article>
 
                 <article class="tarjeta-categoria">
@@ -82,7 +81,7 @@
                     </div>
                     <h3>Herramientas</h3>
                     <p>Ganchillos y recursos esenciales para trabajar con precisión.</p>
-                    <a href="catalogo.html">Ver categoría</a>
+                    <a href="catalogo.html?categoria=CAT03">Ver categoría</a>
                 </article>
 
                 <article class="tarjeta-categoria">
@@ -92,7 +91,7 @@
                     </div>
                     <h3>Accesorios</h3>
                     <p>Detalles complementarios que embellecen y facilitan el proceso.</p>
-                    <a href="catalogo.html">Ver categoría</a>
+                    <a href="catalogo.html?categoria=CAT04">Ver categoría</a>
                 </article>
             </div>
         </section>
@@ -109,34 +108,28 @@
             </p>
 
             <div class="panel carrusel-artesanal">
-                <div class="controles-carrusel">
-                    <button type="button" id="pausarCarrusel" hidden aria-pressed="false">Pausar carrusel</button>
-                </div>
-                <div class="carrusel-ventana" tabindex="0" aria-label="Carrusel de artesanías">
+                <div class="carrusel-ventana" tabindex="0" role="region" aria-label="Carrusel de artesanías. Pulsa espacio para detener o reanudar el movimiento; flechas para recorrerlo.">
                     <div class="carrusel-pista" id="pistaArtesanias"></div>
                 </div>
 
+                <p class="ayuda-carrusel">Explora las piezas a tu ritmo. Con el teclado, usa Espacio para detener o reanudar y las flechas para desplazarte.</p>
                 <p class="aviso" id="estadoCarrusel">Cargando artesanías destacadas...</p>
             </div>
         </section>
 
         <section class="bloque-home crecimiento-profesional">
             <article class="panel">
-                <span class="eyebrow">Crecimiento profesional</span>
+                <span class="eyebrow">Crecimiento personal</span>
                 <h3>Razones para usar nuestra tienda</h3>
-                <p>
-                    Esta propuesta académica no solo muestra productos; también
-                    representa una experiencia pensada para inspirar, orientar y acompañar
-                    a quienes desean aprender, crear o perfeccionar su trabajo artesanal.
-                </p>
-
+                <p class="crecimiento-entradilla">Todo gran proyecto comienza con una pequeña puntada. No importa si estás aprendiendo a sostener tu primer ganchillo o si ya llevas años creando: siempre hay un color, una textura o una idea nueva por descubrir.</p>
+                <p>Queremos que este sea un espacio donde puedas explorar sin prisa, encontrar inspiración y elegir los materiales que mejor acompañen tu manera de crear. El crochet también puede ser una pausa para ti, una oportunidad de expresar lo que sientes y de disfrutar el proceso, incluso cuando una puntada no sale como esperabas.</p>
                 <ul class="lista-razones">
-                    <li>Catálogo organizado por categorías para ubicar cada recurso con facilidad.</li>
-                    <li>Presentación clara de productos, precios y descripciones ilustrativas.</li>
-                    <li>Inspiración visual para nuevos proyectos de crochet y tejido creativo.</li>
-                    <li>Experiencia amigable para principiantes, estudiantes y personas aficionadas.</li>
-                    <li>Base ideal para futuras mejoras académicas en usabilidad, diseño y desarrollo web.</li>
+                    <li><strong>Aprende a tu ritmo.</strong> Descubre materiales y herramientas para cada etapa de tu aprendizaje.</li>
+                    <li><strong>Da vida a tus ideas.</strong> Encuentra inspiración en distintas piezas, colores y texturas.</li>
+                    <li><strong>Crea con confianza.</strong> Consulta descripciones y precios ilustrativos en un catálogo sencillo y organizado.</li>
+                    <li><strong>Valora lo hecho a mano.</strong> Reconoce la paciencia y el cariño que hay detrás de cada creación.</li>
                 </ul>
+                <p class="crecimiento-cierre">Cada proyecto es una oportunidad para aprender algo nuevo y hacer de lo cotidiano algo especial.</p>
             </article>
 
             <article class="panel panel-imagen imagen-crecimiento">
@@ -153,12 +146,28 @@
         </section>
     </main>
 
-    <footer>
-        <p>Tienda Web de Crochet</p>
-        <p>Proyecto de Desarrollo de Software IV y V</p>
-        <p>Demostración educativa · Fotografías ilustrativas</p>
-        <p><a href="creditos-imagenes.html">Créditos del catálogo</a> · Fotografías editoriales: <a href="https://www.pexels.com/photo/crop-craftswoman-with-hook-and-crocheted-textile-at-home-7585792/">Miriam Alonso / Pexels</a> (<a href="https://www.pexels.com/photo/a-woman-crocheting-7585259/">crecimiento profesional</a>)</p>
-    </footer>
+    <footer class="pie-institucional">
+    <div class="pie-contenido">
+        <div class="pie-universidad">
+            <a href="https://utp.ac.pa/" target="_blank" rel="noopener noreferrer" aria-label="Universidad Tecnológica de Panamá (abre otra pestaña)">
+                <img class="logo-utp" src="https://utp.ac.pa/sites/default/files/documentos/2024/imagen/11_logo_utp_-_blanco_rgb_sin_fondo.png" alt="" width="100" height="100" loading="lazy">
+                <strong>Universidad Tecnológica de Panamá (UTP)</strong>
+            </a>
+            <p>Proyecto Final de Desarrollo IV y Desarrollo V</p>
+        </div>
+        <div class="pie-estudiantes">
+            <h2>Estudiantes</h2>
+            <ul><li>Fabián Ferrer</li><li>Alvin Nuñez</li><li>Reynaldo Gonzalez</li></ul>
+        </div>
+        <div class="pie-recursos">
+            <h2>Recursos del proyecto</h2>
+            <a href="creditos-imagenes.html"><img src="img/general/icono-tela.svg" alt="" width="22" height="22"> Créditos del catálogo</a>
+            <a href="https://github.com/fabianLinuxHardwareC/P-gina_Crochet" target="_blank" rel="noopener noreferrer" aria-label="Repositorio GitHub (abre otra pestaña)"><img src="img/general/icono-github.svg" alt="" width="22" height="22"> Repositorio GitHub</a>
+            <p class="pie-url">github.com/fabianLinuxHardwareC/P-gina_Crochet</p>
+        </div>
+    </div>
+    <div class="pie-nota">Crochet Paradise · Demostración educativa, sin ventas reales. <a href="https://www.pexels.com/photo/crop-craftswoman-with-hook-and-crocheted-textile-at-home-7585792/">Fotografías editoriales: Miriam Alonso / Pexels</a> · <a href="https://www.pexels.com/photo/a-woman-crocheting-7585259/">Crecimiento personal</a>.</div>
+</footer>
 
 </body>
 

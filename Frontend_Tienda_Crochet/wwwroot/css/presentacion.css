@@ -1,21 +1,6 @@
-/* Presentación compartida: Inicio y Nosotros. Versión 1.4. */
+/* Presentación de Inicio y Nosotros. Fondo global definido en estilos.css. v1.5. */
 :root {
-    --opacidad-floral: 0.14;
     --marco-foto: #faf6f2;
-}
-
-/* Una capa crema de 86 % deja ver solo el 14 % de la imagen de referencia.
-   La opacidad no se aplica al body ni a sus hijos. */
-body.fondo-floral {
-    background-color: var(--fondo);
-    background-image: linear-gradient(
-        rgba(255, 248, 245, calc(1 - var(--opacidad-floral))),
-        rgba(255, 248, 245, calc(1 - var(--opacidad-floral)))
-    ), url("../img/general/fondo-floral.png");
-    background-size: 100% 100%, 612px 408px;
-    background-repeat: no-repeat, repeat;
-    background-position: center, top left;
-    background-attachment: scroll;
 }
 
 body.fondo-floral > header, body.fondo-floral > footer {

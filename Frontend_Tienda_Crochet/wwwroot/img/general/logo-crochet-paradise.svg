@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 285 100" role="img" aria-labelledby="titulo">
+<title id="titulo">Crochet Paradise</title>
+<defs><clipPath id="ovillo"><circle cx="48" cy="49" r="32"/></clipPath></defs>
+<circle cx="48" cy="49" r="42" fill="#FFF8F5"/>
+<path d="M19 82 Q 9 68 23 61 M77 27 L94 10 Q100 4 103 10 Q106 15 99 20" fill="none" stroke="#59465E" stroke-width="5" stroke-linecap="round"/>
+<circle cx="48" cy="49" r="32" fill="#EBC5CF" stroke="#59465E" stroke-width="2.4"/>
+<g clip-path="url(#ovillo)" fill="none" stroke="#59465E" stroke-width="2.4" stroke-linecap="round">
+<path d="M10 20 Q38 42 84 51 M8 29 Q39 51 86 60 M10 39 Q40 61 84 69 M15 49 Q44 71 76 76"/>
+<path d="M22 80 Q38 41 79 19 M32 84 Q52 42 88 26 M42 87 Q63 48 91 37" stroke="#FFF8F5" stroke-width="8"/>
+<path d="M22 80 Q38 41 79 19 M32 84 Q52 42 88 26 M42 87 Q63 48 91 37" stroke="#59465E" stroke-width="2.5"/>
+</g>
+<path d="M77 58 C89 83 106 87 115 72 C121 60 109 57 105 68 C102 80 121 88 136 81" fill="none" stroke="#59465E" stroke-width="2.7" stroke-linecap="round"/>
+<path d="M8 19 C14 7 26 12 26 23 C15 25 9 26 8 19Z" fill="#BFD8CB"/><path d="M79 79 C86 71 92 76 92 85 C83 88 78 85 79 79Z" fill="#D6CCE7"/>
+<text x="113" y="47" fill="#59465E" font-family="Georgia,serif" font-style="italic" font-weight="bold" font-size="34">Crochet</text>
+<text x="117" y="73" fill="#59465E" font-family="Arial,sans-serif" font-weight="700" font-size="17" letter-spacing="4.1">PARADISE</text>
+<path d="M240 23 q7 -12 13 0 q-6 11 -13 0" fill="#EBC5CF"/><path d="M252 34 q12 -5 14 6 q-10 6 -14 -6" fill="#BFD8CB"/>
+</svg>

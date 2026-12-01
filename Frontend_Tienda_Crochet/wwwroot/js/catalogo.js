@@ -6,7 +6,8 @@ const botones = document.querySelectorAll(".filtros-categorias button[data-categ
 
 let productos = [];
 let categorias = [];
-let categoriaSeleccionada = "todas";
+const categoriaUrl = new URLSearchParams(window.location.search).get("categoria");
+let categoriaSeleccionada = Array.from(botones).some(boton => boton.dataset.categoria === categoriaUrl) ? categoriaUrl : "todas";
 
 function crearElemento(etiqueta, texto, clase) {
     const elemento = document.createElement(etiqueta);
@@ -26,7 +27,7 @@ function mostrarMensaje(texto, accion = null) {
 }
 
 function crearTarjeta(producto) {
-    const tarjeta = crearElemento("article", "", "tarjeta-producto");
+    const tarjeta = crearElemento("article", "", "tarjeta-producto tarjeta-navegable");
     const nombre = crearElemento("h3", producto.nombre);
     const imagenContenedor = crearElemento("div", "Imagen no disponible", "imagen-producto");
 
@@ -53,6 +54,10 @@ function crearTarjeta(producto) {
 
     const enlace = crearElemento("a", "Ver detalle");
     enlace.href = "detalle-producto.html?id=" + encodeURIComponent(producto.id);
+    enlace.className = "enlace-producto";
+    enlace.target = "_blank";
+    enlace.rel = "noopener noreferrer";
+    enlace.setAttribute("aria-label", "Ver detalle de " + producto.nombre + " (abre otra pestaña)");
     tarjeta.append(nombre, imagenContenedor, precio, nombreCategoria, disponibilidad, enlace);
     return tarjeta;
 }

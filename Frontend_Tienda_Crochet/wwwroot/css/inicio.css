@@ -303,3 +303,25 @@
     .carrusel-pista .item-carrusel[aria-hidden="true"] { display: none; }
     .controles-carrusel { display: none; }
 }
+
+/* v1.6: desplazamiento continuo controlado por JavaScript y foto editorial enmarcada. */
+.carrusel-artesanal { padding: 18px; }
+.carrusel-ventana { overflow-x: auto; scrollbar-width: none; overscroll-behavior-inline: contain; }
+.carrusel-ventana::-webkit-scrollbar { display: none; }
+.carrusel-pista { animation: none; transform: none; padding-right: 18px; }
+.carrusel-pista .item-carrusel { position: relative; }
+.item-carrusel a { color: var(--texto); text-decoration: none; display: block; height: 100%; }
+.item-carrusel a:focus-visible { outline: 3px solid var(--texto); outline-offset: -4px; border-radius: 14px; }
+.item-carrusel a:hover .titulo-carrusel { text-decoration: underline; text-underline-offset: 3px; }
+.ayuda-carrusel { font-size: .8rem; margin: 10px 0 0; color: #69576c; }
+.crecimiento-profesional { align-items: stretch; gap: clamp(18px,3vw,36px); }
+.crecimiento-profesional .panel:not(.imagen-crecimiento) { padding: clamp(22px,3vw,40px); }
+.crecimiento-profesional .imagen-crecimiento { aspect-ratio: auto; min-height: 0; max-height: none; align-self: stretch; position: relative; display: block; padding: 12px; background: #fff; border-radius: 18px; }
+.crecimiento-profesional .imagen-crecimiento img { position: absolute; inset: 12px; width: calc(100% - 24px); height: calc(100% - 24px); object-fit: cover; object-position: 55% 48%; border-radius: 10px; }
+.crecimiento-entradilla { font-weight: 600; }
+.crecimiento-cierre { margin: 20px 0 0; font-style: italic; padding: 14px 16px; border-left: 3px solid var(--menta); background: #f6f9f6; border-radius: 0 8px 8px 0; }
+@media (max-width: 760px) { .crecimiento-profesional .imagen-crecimiento { min-height: 320px; aspect-ratio: 4 / 3; } .carrusel-artesanal { padding: 12px; } }
+@media (prefers-reduced-motion: reduce), (pointer: coarse) { .carrusel-ventana { scrollbar-width: thin; } .carrusel-ventana::-webkit-scrollbar { display: block; } .carrusel-pista .item-carrusel[aria-hidden="true"] { display: none; } }
+/* Impide que la relación de aspecto de la imagen ensanche la columna móvil. */
+.crecimiento-profesional .imagen-crecimiento { width: 100%; max-width: 100%; }
+@media (max-width: 760px) { .crecimiento-profesional .imagen-crecimiento { min-height: 0; aspect-ratio: 4 / 3; } }

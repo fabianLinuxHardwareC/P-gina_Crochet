@@ -3,18 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/estilos.css">
-    <link rel="stylesheet" href="../css/administracion.css">
-    <link rel="stylesheet" href="../css/responsive.css">
-    <title>Gestión de productos | Administración | Crochet</title>
+    <link rel="stylesheet" href="../css/estilos.css?v=1.6">
+    <link rel="stylesheet" href="../css/administracion.css?v=1.6">
+    <link rel="stylesheet" href="../css/responsive.css?v=1.6">
+    <title>Gestión de productos | Administración | Crochet Paradise</title>
+    <link rel="stylesheet" href="../css/identidad.css?v=1.6">
 </head>
     <body class="administracion">
         <!-- Encabezado y navegación -->
         <header>
-            <div class="marca">
-                <span>Logo</span>
-                <h1>Administración | Crochet</h1>
-            </div>
+            <a class="marca" href="../index.html" aria-label="Crochet Paradise, volver al inicio"><img class="logo-tienda" src="../img/general/logo-crochet-paradise.svg" alt="Crochet Paradise" width="285" height="100"></a>
+            <span class="etiqueta-admin">Administración</span>
             <nav aria-label="Navegación principal">
                 <ul>
                     <li><a href="productos.html" aria-current="page">Productos</a></li>
@@ -79,9 +78,27 @@
             </section>
         </main>
 
-        <footer>
-            <p>Administración · Datos ilustrativos</p>
-            <p>Proyecto de Desarrollo de Software IV y V</p>
-        </footer>
+        <footer class="pie-institucional">
+    <div class="pie-contenido">
+        <div class="pie-universidad">
+            <a href="https://utp.ac.pa/" target="_blank" rel="noopener noreferrer" aria-label="Universidad Tecnológica de Panamá (abre otra pestaña)">
+                <img class="logo-utp" src="https://utp.ac.pa/sites/default/files/documentos/2024/imagen/11_logo_utp_-_blanco_rgb_sin_fondo.png" alt="" width="100" height="100" loading="lazy">
+                <strong>Universidad Tecnológica de Panamá (UTP)</strong>
+            </a>
+            <p>Proyecto Final de Desarrollo IV y Desarrollo V</p>
+        </div>
+        <div class="pie-estudiantes">
+            <h2>Estudiantes</h2>
+            <ul><li>Fabián Ferrer</li><li>Alvin Nuñez</li><li>Reynaldo Gonzalez</li></ul>
+        </div>
+        <div class="pie-recursos">
+            <h2>Recursos del proyecto</h2>
+            <a href="../creditos-imagenes.html"><img src="../img/general/icono-tela.svg" alt="" width="22" height="22"> Créditos del catálogo</a>
+            <a href="https://github.com/fabianLinuxHardwareC/P-gina_Crochet" target="_blank" rel="noopener noreferrer" aria-label="Repositorio GitHub (abre otra pestaña)"><img src="../img/general/icono-github.svg" alt="" width="22" height="22"> Repositorio GitHub</a>
+            <p class="pie-url">github.com/fabianLinuxHardwareC/P-gina_Crochet</p>
+        </div>
+    </div>
+    <div class="pie-nota">Crochet Paradise · Demostración educativa, sin ventas reales.</div>
+</footer>
     </body>
 </html>
