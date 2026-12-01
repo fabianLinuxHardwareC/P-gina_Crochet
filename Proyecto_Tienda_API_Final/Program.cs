@@ -18,10 +18,17 @@ builder.Services.AddOpenApi();
 
 var app = builder.Build();
 
-// Habilitar OpenAPI en desarrollo.
+// Habilitar OpenAPI y Swagger en desarrollo.
 if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();
+
+    app.UseSwaggerUI(options =>
+    {
+        options.SwaggerEndpoint(
+            "/openapi/v1.json",
+            "Crochet Paradise API v1");
+    });
 }
 
 // Redirigir las solicitudes a HTTPS.
