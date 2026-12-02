@@ -1,6 +1,31 @@
-@Proyecto_Tienda_API_Final_HostAddress = http://localhost:5063
+@HostAddress = https://localhost:7069
 
-GET {{Proyecto_Tienda_API_Final_HostAddress}}/weatherforecast/
+### Consultar categorias
+GET {{HostAddress}}/api/categorias
+Accept: application/json
+
+###
+
+### Consultar productos
+GET {{HostAddress}}/api/productos
+Accept: application/json
+
+###
+
+### Consultar un producto
+GET {{HostAddress}}/api/productos/1
+Accept: application/json
+
+###
+
+### Consultar un producto inexistente
+GET {{HostAddress}}/api/productos/-1
+Accept: application/json
+
+###
+
+### Obtener token CSRF
+GET {{HostAddress}}/api/usuarios/csrf
 Accept: application/json
 
 ###
