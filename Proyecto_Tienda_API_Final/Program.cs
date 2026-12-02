@@ -6,7 +6,11 @@ using Proyecto_Tienda_API_Final.Data;
 using Proyecto_Tienda_API_Final.Services;
 using Proyecto_Tienda_API_Final.Dtos;
 
-var builder = WebApplication.CreateBuilder(args);
+// Identificar el comando de creacion del administrador.
+bool crearAdministrador = args.Contains("--crear-admin");
+
+var builder = WebApplication.CreateBuilder(
+    args.Where(a => a != "--crear-admin").ToArray());
 
 // Registrar controladores y proteccion CSRF.
 builder.Services.AddControllersWithViews(options =>
@@ -66,6 +70,25 @@ builder.Services.AddProblemDetails();
 builder.Services.AddOpenApi();
 
 var app = builder.Build();
+
+// Crear el administrador desde la terminal.
+if (crearAdministrador)
+{
+    if (!app.Environment.IsDevelopment())
+    {
+        Console.WriteLine(
+            "Este comando solo se permite en desarrollo.");
+
+        return;
+    }
+
+    using var scope = app.Services.CreateScope();
+
+    await InicializadorAdministrador.EjecutarAsync(
+        scope.ServiceProvider);
+
+    return;
+}
 
 // Controlar errores inesperados.
 app.UseExceptionHandler();
