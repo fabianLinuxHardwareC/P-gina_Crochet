@@ -1,6 +1,8 @@
+using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Proyecto_Tienda_API_Final.Data;
 using Proyecto_Tienda_API_Final.Services;
+using Proyecto_Tienda_API_Final.Dtos;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -17,6 +19,12 @@ builder.Services.AddDbContext<TiendaCrochetDbContext>(options =>
 // Registrar los servicios.
 builder.Services.AddScoped<ICategoriaService, CategoriaService>();
 builder.Services.AddScoped<IProductoService, ProductoService>();
+builder.Services.AddScoped<IUsuarioService, UsuarioService>();
+
+// Registrar el generador de hash.
+builder.Services.AddScoped<
+    IPasswordHasher<UsuarioDto>,
+    PasswordHasher<UsuarioDto>>();
 
 // Configurar OpenAPI.
 builder.Services.AddOpenApi();
