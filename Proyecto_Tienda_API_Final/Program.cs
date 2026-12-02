@@ -29,6 +29,7 @@ builder.Services.AddDbContext<TiendaCrochetDbContext>(options =>
 builder.Services.AddScoped<ICategoriaService, CategoriaService>();
 builder.Services.AddScoped<IProductoService, ProductoService>();
 builder.Services.AddScoped<IUsuarioService, UsuarioService>();
+builder.Services.AddScoped<IPedidoService, PedidoService>();
 
 // Registrar el generador de hash.
 builder.Services.AddScoped<
