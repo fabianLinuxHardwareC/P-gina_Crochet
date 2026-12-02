@@ -1,4 +1,6 @@
+using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using Proyecto_Tienda_API_Final.Data;
 using Proyecto_Tienda_API_Final.Services;
@@ -6,13 +8,16 @@ using Proyecto_Tienda_API_Final.Dtos;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Registrar los controladores.
-builder.Services.AddControllers();
+// Registrar controladores y proteccion CSRF.
+builder.Services.AddControllersWithViews(options =>
+{
+    options.Filters.Add(new AutoValidateAntiforgeryTokenAttribute());
+});
 
-// Obtener la cadena de conexión.
+// Obtener la cadena de conexion.
 var conexion = builder.Configuration.GetConnectionString("ConexionSQL");
 
-// Registrar Entity Framework y SQL Server.
+// Registrar Entity Framework.
 builder.Services.AddDbContext<TiendaCrochetDbContext>(options =>
     options.UseSqlServer(conexion));
 
@@ -26,10 +31,47 @@ builder.Services.AddScoped<
     IPasswordHasher<UsuarioDto>,
     PasswordHasher<UsuarioDto>>();
 
+// Configurar autenticacion mediante cookies.
+builder.Services.AddAuthentication(
+    CookieAuthenticationDefaults.AuthenticationScheme)
+    .AddCookie(options =>
+    {
+        options.Cookie.Name = "CrochetParadise.Sesion";
+        options.Cookie.HttpOnly = true;
+        options.Cookie.SecurePolicy = CookieSecurePolicy.Always;
+        options.Cookie.SameSite = SameSiteMode.Strict;
+
+        options.ExpireTimeSpan = TimeSpan.FromHours(2);
+        options.SlidingExpiration = false;
+    });
+
+// Registrar la autorizacion.
+builder.Services.AddAuthorization();
+
+// Configurar la proteccion CSRF.
+builder.Services.AddAntiforgery(options =>
+{
+    options.HeaderName = "X-CSRF-TOKEN";
+
+    options.Cookie.Name = "CrochetParadise.Csrf";
+    options.Cookie.HttpOnly = true;
+    options.Cookie.SecurePolicy = CookieSecurePolicy.Always;
+    options.Cookie.SameSite = SameSiteMode.Strict;
+});
+
+// Configurar las respuestas de error.
+builder.Services.AddProblemDetails();
+
 // Configurar OpenAPI.
 builder.Services.AddOpenApi();
 
 var app = builder.Build();
+
+// Controlar errores inesperados.
+app.UseExceptionHandler();
+
+// Redirigir las solicitudes a HTTPS.
+app.UseHttpsRedirection();
 
 // Habilitar OpenAPI y Swagger en desarrollo.
 if (app.Environment.IsDevelopment())
@@ -44,14 +86,12 @@ if (app.Environment.IsDevelopment())
     });
 }
 
-// Redirigir las solicitudes a HTTPS.
-app.UseHttpsRedirection();
-
-// Habilitar la autorización.
+// Habilitar autenticacion y autorizacion.
+app.UseAuthentication();
 app.UseAuthorization();
 
 // Habilitar las rutas de los controladores.
 app.MapControllers();
 
-// Iniciar la aplicación.
+// Iniciar la aplicacion.
 app.Run();
