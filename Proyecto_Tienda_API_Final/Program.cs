@@ -36,6 +36,18 @@ builder.Services.AddScoped<
     IPasswordHasher<UsuarioDto>,
     PasswordHasher<UsuarioDto>>();
 
+// Configurar CORS para el Frontend.
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("FrontendCrochet", policy =>
+    {
+        policy.WithOrigins("https://localhost:7191")
+              .WithMethods("GET", "POST", "PUT", "DELETE")
+              .AllowAnyHeader()
+              .AllowCredentials();
+    });
+});
+
 // Configurar autenticacion mediante cookies.
 builder.Services.AddAuthentication(
     CookieAuthenticationDefaults.AuthenticationScheme)
@@ -108,6 +120,15 @@ if (app.Environment.IsDevelopment())
             "/openapi/v1.json",
             "Crochet Paradise API v1");
     });
+}
+
+// Habilitar el enrutamiento.
+app.UseRouting();
+
+// Permitir la comunicacion con el Frontend.
+if (app.Environment.IsDevelopment())
+{
+    app.UseCors("FrontendCrochet");
 }
 
 // Habilitar autenticacion y autorizacion.
