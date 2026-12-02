@@ -11,7 +11,7 @@ public class ActualizarProductoDto
     [Required(ErrorMessage = "La descripcion es obligatoria.")]
     [StringLength(500)]
     public string Descripcion { get; set; } = string.Empty;
-
+     
     [Range(typeof(decimal), "0.01", "99999999.99",
         ParseLimitsInInvariantCulture = true,
         ErrorMessage = "El precio debe ser positivo y estar dentro del rango permitido.")]
