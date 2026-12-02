@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilos.css?v=1.6">
+    <link rel="stylesheet" href="css/responsive.css?v=1.6">
+    <title>Crear cuenta | Crochet Paradise</title>
+    <link rel="stylesheet" href="css/identidad.css?v=1.6">
+</head>
+    <body>
+        <!-- Encabezado y navegación -->
+        <header>
+            <a class="marca" href="index.html" aria-label="Crochet Paradise, volver al inicio"><img class="logo-tienda" src="img/general/logo-crochet-paradise.svg" alt="Crochet Paradise" width="285" height="100"></a>
+            <nav aria-label="Navegación principal">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="catalogo.html">Catálogo</a></li>
+                    <li><a href="carrito.html">Carrito</a></li>
+                    <li><a href="nosotros.html?v=1.6">Nosotros</a></li>
+                    <li><a href="soporte.html">Soporte</a></li>
+                    <li><a href="registrarse.html">Registrarse</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Contenido principal -->
+        <main>
+            <h2>Crear cuenta</h2>
+            <div class="dos-columnas">
+                <section class="panel">
+                    <h3>Datos de tu cuenta</h3>
+                    <!-- El registro se conectará a la API en una etapa posterior. -->
+                    <form id="formRegistro" method="post">
+                        <div class="fila-campos">
+                            <div class="campo">
+                                <label for="nombre">Nombre</label>
+                                <input type="text" id="nombre" name="nombre" placeholder="Nombre" required autocomplete="given-name">
+                            </div>
+                            <div class="campo">
+                                <label for="apellido">Apellido</label>
+                                <input type="text" id="apellido" name="apellido" placeholder="Apellido" required autocomplete="family-name">
+                            </div>
+                        </div>
+                        <div class="campo">
+                            <label for="correo">Correo electrónico</label>
+                            <input type="email" id="correo" name="correo" placeholder="nombre@ejemplo.com" required autocomplete="email">
+                        </div>
+                        <div class="campo">
+                            <label for="contrasena">Contraseña</label>
+                            <input type="password" id="contrasena" name="contrasena" required autocomplete="new-password">
+                        </div>
+                        <div class="campo">
+                            <label for="confirmarContrasena">Confirmar contraseña</label>
+                            <input type="password" id="confirmarContrasena" name="confirmarContrasena" required autocomplete="new-password">
+                        </div>
+                        <button type="button" id="crearCuenta">Crear cuenta</button>
+                    </form>
+                    <p class="aviso">Todos los campos son obligatorios. Las contraseñas deben coincidir.</p>
+                    <p class="mensaje" id="mensaje" role="status" hidden></p>
+                </section>
+                <aside class="panel">
+                    <h3>¿Ya tienes cuenta?</h3>
+                    <p>Inicia sesión con tus credenciales para continuar tu compra.</p>
+                    <a class="boton" href="iniciar-sesion.html">Iniciar sesión</a>
+                </aside>
+            </div>
+        </main>
+
+        <footer class="pie-institucional">
+    <div class="pie-contenido">
+        <div class="pie-universidad">
+            <a href="https://utp.ac.pa/" target="_blank" rel="noopener noreferrer" aria-label="Universidad Tecnológica de Panamá (abre otra pestaña)">
+                <img class="logo-utp" src="https://utp.ac.pa/sites/default/files/documentos/2024/imagen/11_logo_utp_-_blanco_rgb_sin_fondo.png" alt="" width="100" height="100" loading="lazy">
+                <strong>Universidad Tecnológica de Panamá (UTP)</strong>
+            </a>
+            <p>Proyecto Final de Desarrollo IV y Desarrollo V</p>
+        </div>
+        <div class="pie-estudiantes">
+            <h2>Estudiantes</h2>
+            <ul><li>Fabián Ferrer</li><li>Alvin Nuñez</li><li>Reynaldo Gonzalez</li></ul>
+        </div>
+        <div class="pie-recursos">
+            <h2>Recursos del proyecto</h2>
+            <a href="creditos-imagenes.html"><img src="img/general/icono-tela.svg" alt="" width="22" height="22"> Créditos del catálogo</a>
+            <a href="https://github.com/fabianLinuxHardwareC/P-gina_Crochet" target="_blank" rel="noopener noreferrer" aria-label="Repositorio GitHub (abre otra pestaña)"><img src="img/general/icono-github.svg" alt="" width="22" height="22"> Repositorio GitHub</a>
+            <p class="pie-url">github.com/fabianLinuxHardwareC/P-gina_Crochet</p>
+        </div>
+    </div>
+    <div class="pie-nota">Crochet Paradise · Demostración educativa, sin ventas reales.</div>
+</footer>
+    </body>
+</html>

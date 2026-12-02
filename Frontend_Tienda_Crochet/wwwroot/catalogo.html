@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilos.css?v=1.6">
+    <link rel="stylesheet" href="css/responsive.css?v=1.6">
+    <link rel="stylesheet" href="css/catalogo.css?v=1.6">
+    <script src="js/catalogo.js?v=1.6" defer></script>
+
+    <title>Catálogo | Crochet Paradise</title>
+    <script src="js/animaciones.js?v=1.6" defer></script>
+    <link rel="stylesheet" href="css/identidad.css?v=1.6">
+</head>
+    <body>
+        <!-- Encabezado y navegación -->
+        <header>
+            <a class="marca" href="index.html" aria-label="Crochet Paradise, volver al inicio"><img class="logo-tienda" src="img/general/logo-crochet-paradise.svg" alt="Crochet Paradise" width="285" height="100"></a>
+            <nav aria-label="Navegación principal">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="catalogo.html" aria-current="page">Catálogo</a></li>
+                    <li><a href="carrito.html">Carrito</a></li>
+                    <li><a href="nosotros.html?v=1.6">Nosotros</a></li>
+                    <li><a href="soporte.html">Soporte</a></li>
+                    <li><a href="registrarse.html">Registrarse</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Contenido principal -->
+        <main>
+            <h2>Catálogo</h2>
+            <section class="filtros-categorias" aria-labelledby="tituloCategorias">
+                <h3 id="tituloCategorias">Categorías</h3>
+                <div class="acciones">
+                    <button type="button" data-categoria="todas" aria-pressed="true" disabled>Todas</button>
+                    <button type="button" data-categoria="CAT01" aria-pressed="false" disabled>Productos artesanales</button>
+                    <button type="button" data-categoria="CAT02" aria-pressed="false" disabled>Hilos y lanas</button>
+                    <button type="button" data-categoria="CAT03" aria-pressed="false" disabled>Herramientas</button>
+                    <button type="button" data-categoria="CAT04" aria-pressed="false" disabled>Accesorios</button>
+                </div>
+            </section>
+            <p id="cantidadProductos" class="cantidad-productos" role="status"></p>
+            <p class="aviso aviso-fotografias">Fotografías ilustrativas; los colores, cantidades y modelos pueden diferir de los productos descritos.</p>
+            <section id="productos" class="contenedor-productos" aria-label="Productos del catálogo" aria-busy="true"></section>
+            <noscript><p class="aviso">Activa JavaScript para consultar los productos.</p></noscript>
+            <p class="aviso">Los productos agotados pueden consultarse, pero no agregarse al carrito.</p>
+            <p class="mensaje" id="mensaje" role="status" hidden></p>
+        </main>
+
+        <footer class="pie-institucional">
+    <div class="pie-contenido">
+        <div class="pie-universidad">
+            <a href="https://utp.ac.pa/" target="_blank" rel="noopener noreferrer" aria-label="Universidad Tecnológica de Panamá (abre otra pestaña)">
+                <img class="logo-utp" src="https://utp.ac.pa/sites/default/files/documentos/2024/imagen/11_logo_utp_-_blanco_rgb_sin_fondo.png" alt="" width="100" height="100" loading="lazy">
+                <strong>Universidad Tecnológica de Panamá (UTP)</strong>
+            </a>
+            <p>Proyecto Final de Desarrollo IV y Desarrollo V</p>
+        </div>
+        <div class="pie-estudiantes">
+            <h2>Estudiantes</h2>
+            <ul><li>Fabián Ferrer</li><li>Alvin Nuñez</li><li>Reynaldo Gonzalez</li></ul>
+        </div>
+        <div class="pie-recursos">
+            <h2>Recursos del proyecto</h2>
+            <a href="creditos-imagenes.html"><img src="img/general/icono-tela.svg" alt="" width="22" height="22"> Créditos del catálogo</a>
+            <a href="https://github.com/fabianLinuxHardwareC/P-gina_Crochet" target="_blank" rel="noopener noreferrer" aria-label="Repositorio GitHub (abre otra pestaña)"><img src="img/general/icono-github.svg" alt="" width="22" height="22"> Repositorio GitHub</a>
+            <p class="pie-url">github.com/fabianLinuxHardwareC/P-gina_Crochet</p>
+        </div>
+    </div>
+    <div class="pie-nota">Crochet Paradise · Demostración educativa, sin ventas reales.</div>
+</footer>
+    </body>
+</html>

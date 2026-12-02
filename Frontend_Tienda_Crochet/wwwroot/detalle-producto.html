@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilos.css?v=1.6">
+    <link rel="stylesheet" href="css/responsive.css?v=1.6">
+
+    <link rel="stylesheet" href="css/catalogo.css?v=1.6">
+    <link rel="stylesheet" href="css/detalle-producto.css?v=1.6">
+    <script src="js/detalleProducto.js?v=1.6" defer></script>
+    <title>Detalle de producto | Crochet Paradise</title>
+    <link rel="stylesheet" href="css/identidad.css?v=1.6">
+</head>
+    <body>
+        <!-- Encabezado y navegación -->
+        <header>
+            <a class="marca" href="index.html" aria-label="Crochet Paradise, volver al inicio"><img class="logo-tienda" src="img/general/logo-crochet-paradise.svg" alt="Crochet Paradise" width="285" height="100"></a>
+            <nav aria-label="Navegación principal">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="catalogo.html">Catálogo</a></li>
+                    <li><a href="carrito.html">Carrito</a></li>
+                    <li><a href="nosotros.html?v=1.6">Nosotros</a></li>
+                    <li><a href="soporte.html">Soporte</a></li>
+                    <li><a href="registrarse.html">Registrarse</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Contenido principal: los datos se cargan desde productos.json. -->
+        <main class="pagina-detalle">
+            <a class="enlace-regreso" href="catalogo.html">&larr; Volver al catálogo</a>
+            <h2>Detalle de producto</h2>
+
+            <div class="panel estado-detalle" id="estadoDetalle">
+                <p id="mensajeDetalle" role="status">Cargando producto…</p>
+                <button type="button" id="reintentarDetalle" hidden>Reintentar</button>
+            </div>
+            <noscript><p class="aviso">Activa JavaScript para consultar el detalle del producto.</p></noscript>
+
+            <div class="dos-columnas detalle-producto" id="detalleProducto" hidden>
+                <section class="panel panel-fotografia" aria-label="Fotografía del producto">
+                    <div class="imagen-producto imagen-detalle" id="imagenProducto">Imagen no disponible</div>
+                    <p class="nota-fotografia">Fotografía ilustrativa. El color, modelo o cantidad pueden diferir de la descripción.</p>
+                </section>
+                <section class="panel panel-informacion" aria-labelledby="nombreProducto">
+                    <p class="categoria-detalle" id="categoriaProducto"></p>
+                    <h3 id="nombreProducto"></h3>
+                    <p class="precio-detalle"><strong id="precioProducto"></strong> <span>por unidad</span></p>
+                    <p class="estado-stock" id="stockProducto"></p>
+                    <div class="descripcion-detalle">
+                        <h4>Descripción</h4>
+                        <p id="descripcionProducto"></p>
+                    </div>
+                    <div class="campo campo-cantidad">
+                        <label for="cantidad">Cantidad</label>
+                        <input type="number" id="cantidad" name="cantidad" min="1" step="1" value="1" required disabled aria-describedby="notaCantidad">
+                        <p class="nota-cantidad" id="notaCantidad"></p>
+                    </div>
+                    <div class="acciones acciones-detalle">
+                        <button type="button" id="agregarCarrito" disabled aria-describedby="notaCarrito">Agregar al carrito</button>
+                        <a class="boton" href="carrito.html">Ver carrito</a>
+                    </div>
+                    <p class="aviso nota-carrito" id="notaCarrito">La función de agregar al carrito se habilitará en la siguiente etapa del proyecto.</p>
+                </section>
+            </div>
+
+            <!-- Recomendaciones de la misma categoría, sin repetir el producto actual. -->
+            <section class="productos-similares" id="seccionSimilares" aria-labelledby="tituloSimilares" hidden>
+                <div class="encabezado-similares">
+                    <div>
+                        <h2 id="tituloSimilares">Productos similares</h2>
+                        <p>Explora otros productos de esta categoría.</p>
+                    </div>
+                    <a href="catalogo.html">Ver todo el catálogo &rarr;</a>
+                </div>
+                <div class="panel carrusel-similares" role="region" aria-label="Carrusel de productos similares">
+                    <div class="similares-navegacion">
+                        <button type="button" id="anteriorSimilares" class="flecha-similares" aria-label="Productos anteriores" aria-controls="listaSimilares">&#10094;</button>
+                        <p id="estadoSimilares" class="contador-similares" role="status" aria-live="polite"></p>
+                        <button type="button" id="siguienteSimilares" class="flecha-similares" aria-label="Productos siguientes" aria-controls="listaSimilares">&#10095;</button>
+                    </div>
+                    <div class="ventana-similares"><div class="pista-similares" id="listaSimilares"></div></div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="pie-institucional">
+    <div class="pie-contenido">
+        <div class="pie-universidad">
+            <a href="https://utp.ac.pa/" target="_blank" rel="noopener noreferrer" aria-label="Universidad Tecnológica de Panamá (abre otra pestaña)">
+                <img class="logo-utp" src="https://utp.ac.pa/sites/default/files/documentos/2024/imagen/11_logo_utp_-_blanco_rgb_sin_fondo.png" alt="" width="100" height="100" loading="lazy">
+                <strong>Universidad Tecnológica de Panamá (UTP)</strong>
+            </a>
+            <p>Proyecto Final de Desarrollo IV y Desarrollo V</p>
+        </div>
+        <div class="pie-estudiantes">
+            <h2>Estudiantes</h2>
+            <ul><li>Fabián Ferrer</li><li>Alvin Nuñez</li><li>Reynaldo Gonzalez</li></ul>
+        </div>
+        <div class="pie-recursos">
+            <h2>Recursos del proyecto</h2>
+            <a href="creditos-imagenes.html"><img src="img/general/icono-tela.svg" alt="" width="22" height="22"> Créditos del catálogo</a>
+            <a href="https://github.com/fabianLinuxHardwareC/P-gina_Crochet" target="_blank" rel="noopener noreferrer" aria-label="Repositorio GitHub (abre otra pestaña)"><img src="img/general/icono-github.svg" alt="" width="22" height="22"> Repositorio GitHub</a>
+            <p class="pie-url">github.com/fabianLinuxHardwareC/P-gina_Crochet</p>
+        </div>
+    </div>
+    <div class="pie-nota">Crochet Paradise · Demostración educativa, sin ventas reales.</div>
+</footer>
+    </body>
+</html>

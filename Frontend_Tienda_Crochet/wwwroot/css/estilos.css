@@ -1,0 +1,655 @@
+/* Identidad visual: Creativo y Pastel */
+:root {
+    --fondo: #FFF8F5;
+    --rosa: #EBC5CF;
+    --lavanda: #D6CCE7;
+    --menta: #BFD8CB;
+    --texto: #59465E;
+    --blanco: #FFFFFF;
+    --borde: #E2D6DF;
+    --opacidad-floral: 0.14;
+}
+
+/* Configuración general */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--fondo);
+    /* Fondo floral global. La capa crema protege la legibilidad sin
+       reducir la opacidad del contenido. Imagen original del proyecto. */
+    background-image:
+        linear-gradient(rgba(255, 248, 245, calc(1 - var(--opacidad-floral))),
+                        rgba(255, 248, 245, calc(1 - var(--opacidad-floral)))),
+        url("../img/general/fondo-floral.png");
+    background-size: 100% 100%, 612px 408px;
+    background-repeat: no-repeat, repeat;
+    background-position: top left;
+    color: var(--texto);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+    line-height: 1.25;
+    margin: 0 0 16px;
+}
+
+p {
+    margin: 0 0 16px;
+}
+
+a {
+    color: var(--texto);
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* Encabezado y navegación */
+header {
+    background-color: var(--blanco);
+    border-bottom: 1px solid var(--borde);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px 5%;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.marca span {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background-color: var(--rosa);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.marca h1 {
+    font-size: 20px;
+    margin: 0;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a, nav button {
+    display: inline-block;
+    padding: 9px 12px;
+    border-radius: 8px;
+    color: var(--texto);
+    background-color: transparent;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover, nav button:hover,
+nav a[aria-current="page"] {
+    background-color: var(--lavanda);
+    color: var(--texto);
+}
+
+/* Contenido principal */
+main {
+    flex: 1;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 32px 0;
+}
+
+main > h2, .categorias > h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 30px;
+    margin-bottom: 24px;
+}
+
+/* Botones y enlaces de acción */
+button, .boton, .bienvenida a,
+.tarjeta-categoria a, .tarjeta-producto a {
+    display: inline-block;
+    background-color: var(--texto);
+    color: var(--blanco);
+    border: 1px solid transparent;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font: inherit;
+    font-weight: bold;
+    font-size: 14px;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+}
+
+button:hover, .boton:hover, .bienvenida a:hover,
+.tarjeta-categoria a:hover, .tarjeta-producto a:hover {
+    background-color: #44334A;
+    color: var(--blanco);
+}
+
+button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+/* Página de inicio */
+.bienvenida {
+    background-color: var(--rosa);
+    border-radius: 20px;
+    padding: 52px 40px;
+    margin-bottom: 36px;
+}
+
+.bienvenida h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(28px, 4vw, 46px);
+    max-width: 650px;
+}
+
+.bienvenida p {
+    max-width: 580px;
+    font-size: 17px;
+    margin-bottom: 24px;
+}
+
+/* Categorías y catálogo */
+.contenedor-categorias, .contenedor-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+    gap: 20px;
+}
+
+.tarjeta-categoria, .tarjeta-producto, .panel {
+    background-color: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: 14px;
+    padding: 20px;
+    min-width: 0;
+}
+
+.tarjeta-categoria, .tarjeta-producto {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.tarjeta-categoria h3, .tarjeta-producto h3 {
+    font-size: 18px;
+    margin: 12px 0;
+}
+
+.tarjeta-categoria a, .tarjeta-producto a {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+.imagen-categoria, .imagen-producto, .imagen-negocio,
+.foto-integrante, .imagen-miniatura {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--lavanda);
+    border-radius: 10px;
+    padding: 12px;
+    color: var(--texto);
+    font-size: 14px;
+    text-align: center;
+}
+
+.imagen-categoria, .imagen-producto {
+    min-height: 165px;
+    margin-bottom: 12px;
+}
+
+.tarjeta-categoria:nth-child(1) .imagen-categoria {
+    background-color: var(--rosa);
+}
+
+.tarjeta-categoria:nth-child(2) .imagen-categoria {
+    background-color: var(--lavanda);
+}
+
+.tarjeta-categoria:nth-child(3) .imagen-categoria {
+    background-color: var(--menta);
+}
+
+.tarjeta-categoria:nth-child(4) .imagen-categoria {
+    background-color: #F3DFD3;
+}
+
+.filtros-categorias {
+    margin-bottom: 24px;
+}
+
+.filtros-categorias button {
+    background-color: var(--lavanda);
+    color: var(--texto);
+}
+
+.filtros-categorias button:hover {
+    background-color: var(--texto);
+    color: var(--blanco);
+}
+
+.precio, .total {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.disponibilidad {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Paneles, detalle y formularios */
+.dos-columnas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+    gap: 24px;
+    align-items: start;
+}
+
+.carrito {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+}
+
+.panel > .imagen-producto, .imagen-negocio {
+    min-height: 240px;
+    margin-bottom: 20px;
+}
+
+.campo {
+    margin-bottom: 18px;
+    min-width: 0;
+}
+
+.campo label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+input, select, textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 10px 12px;
+    color: var(--texto);
+    background-color: var(--blanco);
+    border: 1px solid #A99BAA;
+    border-radius: 8px;
+    font: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.fila-campos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr));
+    gap: 16px;
+}
+
+.acciones {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+:focus-visible {
+    outline: 3px solid #59465E;
+    outline-offset: 3px;
+}
+
+/* Tablas y carrito */
+.contenedor-tabla {
+    overflow-x: auto;
+    margin-bottom: 20px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 440px;
+    font-size: 14px;
+}
+
+caption {
+    text-align: left;
+    padding-bottom: 10px;
+    font-weight: bold;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    vertical-align: middle;
+    border-bottom: 1px solid var(--borde);
+}
+
+th {
+    background-color: var(--lavanda);
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--fondo);
+}
+
+.control-cantidad {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.control-cantidad input {
+    width: 60px;
+    padding: 6px;
+}
+
+.control-cantidad button, td button, td .boton {
+    padding: 7px 10px;
+    font-size: 13px;
+}
+
+.imagen-miniatura {
+    display: inline-flex;
+    width: 42px;
+    height: 42px;
+    font-size: 11px;
+    margin-right: 6px;
+}
+
+.confirmacion {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+/* Nosotros */
+.integrante {
+    border-bottom: 1px solid var(--borde);
+    padding: 16px 0;
+}
+
+.integrante:last-child {
+    border-bottom: none;
+}
+
+.foto-integrante {
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    background-color: var(--rosa);
+    margin-bottom: 12px;
+}
+
+.integrante h4, .integrante p {
+    margin-bottom: 8px;
+}
+
+/* Avisos y mensajes */
+.aviso, .mensaje {
+    background-color: var(--menta);
+    border-radius: 10px;
+    padding: 16px;
+    margin: 24px 0 0;
+}
+
+.aviso p:last-child {
+    margin-bottom: 0;
+}
+
+main > .aviso {
+    margin-bottom: 20px;
+}
+
+/* Pie de página */
+footer {
+    background-color: var(--lavanda);
+    padding: 20px 5%;
+    text-align: center;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 4px 0;
+}
+
+/* Ajustes comunes de las pantallas comerciales */
+nav button {
+    border: 1px solid var(--borde);
+}
+
+button, .boton, .bienvenida a, .tarjeta-categoria a,
+.tarjeta-producto a, nav a {
+    transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.tarjeta-producto .precio {
+    margin-bottom: 4px;
+}
+
+.tarjeta-producto:nth-child(4n+1) .imagen-producto {
+    background-color: var(--rosa);
+}
+
+.tarjeta-producto:nth-child(4n+3) .imagen-producto {
+    background-color: var(--menta);
+}
+
+.tarjeta-producto:nth-child(4n+4) .imagen-producto {
+    background-color: #F3DFD3;
+}
+
+.filtros-categorias .acciones {
+    margin-bottom: 0;
+}
+
+.filtros-categorias button[aria-pressed="true"] {
+    background-color: var(--texto);
+    color: var(--blanco);
+}
+
+/* Formularios, paneles y avisos */
+.panel h3 {
+    font-size: 20px;
+}
+
+.panel p, .integrante p {
+    overflow-wrap: anywhere;
+}
+
+.panel > .aviso + .boton {
+    margin-top: 18px;
+}
+
+.panel .acciones:last-child {
+    margin-bottom: 0;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: var(--texto);
+}
+
+input::placeholder, textarea::placeholder {
+    color: #776B7A;
+}
+
+.resumen-carrito .boton {
+    display: block;
+    margin-top: 16px;
+}
+
+.resumen-carrito .total, .resumen-pedido .total {
+    padding-top: 14px;
+    border-top: 1px solid var(--borde);
+}
+
+.carrito table {
+    min-width: 570px;
+}
+
+.control-cantidad input {
+    text-align: center;
+}
+
+.control-cantidad button {
+    min-width: 32px;
+    flex-shrink: 0;
+}
+
+.contenedor-tabla {
+    max-width: 100%;
+}
+
+th, td {
+    overflow-wrap: normal;
+}
+
+/* Confirmación de compra y presentación del equipo */
+.confirmacion .aviso {
+    margin: 0 0 24px;
+    text-align: center;
+}
+
+.confirmacion .aviso p:last-child {
+    margin-bottom: 0;
+}
+
+.integrante {
+    display: grid;
+    grid-template-columns: 68px minmax(0, 1fr);
+    column-gap: 16px;
+    align-items: start;
+}
+
+.integrante .foto-integrante {
+    grid-row: 1 / 3;
+    margin-bottom: 0;
+}
+
+.integrante h4, .integrante p {
+    grid-column: 2;
+}
+
+/* Recursos gráficos reales cuando se incorporen al HTML */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.imagen-categoria img, .imagen-producto img, .imagen-negocio img {
+    width: 100%;
+    border-radius: 6px;
+    object-fit: contain;
+}
+
+/* =========================
+   Ajustes reutilizables
+   ========================= */
+
+.marca {
+    text-decoration: none;
+    color: inherit;
+}
+
+    .marca:hover {
+        text-decoration: none;
+        opacity: 0.96;
+    }
+
+    .marca:focus-visible {
+        outline: 3px solid var(--lavanda);
+        outline-offset: 4px;
+        border-radius: 12px;
+    }
+
+.imagen-categoria img,
+.imagen-negocio img,
+.imagen-editorial img,
+.imagen-seccion img,
+.imagen-lateral img,
+.imagen-crecimiento img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.eyebrow {
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background-color: var(--lavanda);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+}
+
+.titulo-seccion {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(28px, 4vw, 42px);
+    margin-bottom: 14px;
+}
+
+.texto-intro {
+    max-width: 760px;
+    font-size: 17px;
+}
+
+.panel-imagen {
+    overflow: hidden;
+    padding: 0;
+}
+
+.lista-razones,
+.lista-enfoque {
+    margin: 0;
+    padding-left: 22px;
+}
+
+    .lista-razones li,
+    .lista-enfoque li {
+        margin-bottom: 10px;
+    }
+
+/* Encabezado y pie sólidos: las flores solo quedan detrás del contenido. */
+body > header, body > footer { flex-shrink: 0; }
+header a.marca, header a.marca:visited, header a.marca:hover {
+    color: var(--texto);
+    text-decoration: none;
+}
+header a.marca:focus-visible {
+    outline: 3px solid var(--texto);
+    outline-offset: 5px;
+    border-radius: 8px;
+}

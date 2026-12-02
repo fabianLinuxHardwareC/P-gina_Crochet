@@ -1,0 +1,47 @@
+/* Presentación de Inicio y Nosotros. Fondo global definido en estilos.css. v1.5. */
+:root {
+    --marco-foto: #faf6f2;
+}
+
+body.fondo-floral > header, body.fondo-floral > footer {
+    flex-shrink: 0;
+}
+
+body.fondo-floral > main {
+    width: min(92%, 1320px);
+    min-width: 0;
+}
+
+header a.marca, header a.marca:hover, header a.marca:visited {
+    color: var(--texto);
+    text-decoration: none;
+}
+
+header a.marca:focus-visible {
+    outline: 3px solid var(--texto);
+    outline-offset: 5px;
+    border-radius: 8px;
+}
+
+.fondo-floral .eyebrow {
+    display: inline-block;
+    background: var(--lavanda);
+    border-radius: 30px;
+    padding: 5px 12px;
+    font-weight: bold;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.fondo-floral .titulo-seccion {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(27px, 3vw, 40px);
+    margin: 0 0 14px;
+}
+
+.fondo-floral .texto-intro {
+    max-width: 790px;
+    font-size: 17px;
+}
+
+.fondo-floral footer a { color: inherit; text-decoration: underline; }

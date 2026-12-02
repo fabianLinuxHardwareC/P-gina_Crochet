@@ -1,0 +1,52 @@
+/* Área administrativa: conserva la identidad pastel de la tienda. */
+/* Cargar después de estilos.css. */
+
+.administracion header {
+    background-color: var(--lavanda);
+    border-bottom: 1px solid var(--borde);
+}
+
+.administracion .marca span {
+    background-color: var(--blanco);
+}
+
+.administracion nav a:hover,
+.administracion nav button:hover,
+.administracion nav a[aria-current="page"] {
+    background-color: var(--blanco);
+    color: var(--texto);
+}
+
+.administracion main > .acciones {
+    justify-content: flex-end;
+}
+
+.administracion .panel table {
+    min-width: 520px;
+}
+
+.administracion td:last-child .boton,
+.administracion td:last-child button {
+    margin: 3px 4px 3px 0;
+}
+
+/* Diferenciar las acciones de eliminación sin alterar su comportamiento. */
+.administracion button[aria-label^="Eliminar"] {
+    background-color: #FFF0F0;
+    color: #883A50;
+    border-color: #D8A2AE;
+}
+
+.administracion button[aria-label^="Eliminar"]:hover {
+    background-color: #883A50;
+    color: var(--blanco);
+}
+
+.administracion .panel .imagen-producto {
+    min-height: 280px;
+    background-color: var(--rosa);
+}
+
+.administracion footer {
+    background-color: var(--lavanda);
+}
