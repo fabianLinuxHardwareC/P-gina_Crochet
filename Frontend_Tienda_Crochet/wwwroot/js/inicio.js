@@ -91,11 +91,10 @@ if ("IntersectionObserver" in window) {
 
 async function cargarCarruselArtesanias() {
     try {
-        const respuesta = await fetch("datos/productos.json");
-        if (!respuesta.ok) throw new Error("Error HTTP " + respuesta.status);
-        const datos = await respuesta.json();
-        if (!Array.isArray(datos.productos)) throw new Error("Formato de datos incorrecto");
-        const artesanias = datos.productos.filter(producto => producto.estado === "activo" && producto.reservadoParaEmprendimiento === false && producto.categoriaId === "CAT01").slice(0, 10);
+        const productos = await consultarApi("/productos");
+        if (!Array.isArray(productos)) throw new Error("Formato de datos incorrecto.");
+        // En la base actual, la categoría 1 corresponde a Productos artesanales.
+        const artesanias = productos.filter(producto => producto.categoriaId === 1).slice(0, 10);
         if (!artesanias.length) { estadoCarrusel.textContent = "No hay artesanías disponibles."; return; }
         pistaArtesanias.replaceChildren();
         artesanias.forEach(producto => pistaArtesanias.append(crearTarjetaCarrusel(producto)));

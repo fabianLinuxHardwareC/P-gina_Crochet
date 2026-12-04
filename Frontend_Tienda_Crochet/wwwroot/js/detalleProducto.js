@@ -1,4 +1,4 @@
-// Detalle temporal del producto. Utiliza la misma fuente de datos del catálogo.
+// Detalle y productos similares obtenidos desde la API.
 const MAX_SIMILARES = 8;
 const estadoDetalle = document.getElementById("estadoDetalle");
 const mensajeDetalle = document.getElementById("mensajeDetalle");
@@ -9,7 +9,8 @@ const listaSimilares = document.getElementById("listaSimilares");
 const cantidad = document.getElementById("cantidad");
 
 // El ID llega desde el enlace «Ver detalle» del catálogo.
-const idProducto = new URLSearchParams(window.location.search).get("id");
+const idParametro = new URLSearchParams(window.location.search).get("id");
+const idProducto = Number(idParametro);
 
 function crearElemento(etiqueta, texto, clase) {
     const elemento = document.createElement(etiqueta);
@@ -18,10 +19,6 @@ function crearElemento(etiqueta, texto, clase) {
         elemento.className = clase;
     }
     return elemento;
-}
-
-function esProductoVisible(producto) {
-    return producto.estado === "activo" && producto.reservadoParaEmprendimiento === false;
 }
 
 function obtenerCategoria(producto, categorias) {
@@ -166,36 +163,41 @@ async function cargarDetalle() {
     seccionSimilares.hidden = true;
     mostrarEstado("Cargando producto…");
 
-    if (!idProducto) {
+    if (!idParametro) {
         mostrarEstado("No has seleccionado un producto. Vuelve al catálogo y selecciona Ver detalle.");
+        return;
+    }
+    if (!Number.isSafeInteger(idProducto) || idProducto <= 0) {
+        mostrarEstado("El identificador del producto no es válido. Vuelve al catálogo.");
         return;
     }
 
     try {
-        const respuesta = await fetch("datos/productos.json");
-        if (!respuesta.ok) {
-            throw new Error("Error HTTP " + respuesta.status);
+        const producto = await consultarApi("/productos/" + idProducto);
+        if (!producto || producto.id !== idProducto) {
+            throw new Error("Formato de producto incorrecto.");
         }
-        const datos = await respuesta.json();
-        if (!Array.isArray(datos.productos) || !Array.isArray(datos.categorias)) {
+
+        const [productos, categorias] = await Promise.all([
+            consultarApi("/productos"),
+            consultarApi("/categorias")
+        ]);
+        if (!Array.isArray(productos) || !Array.isArray(categorias)) {
             throw new Error("Formato de datos incorrecto.");
         }
 
-        const productos = datos.productos.filter(esProductoVisible);
-        const producto = productos.find(item => item.id === idProducto);
-        if (!producto) {
-            mostrarEstado("El producto solicitado no está disponible. Vuelve al catálogo.");
-            return;
-        }
-
-        mostrarDetalle(producto, datos.categorias);
-        mostrarSimilares(producto, productos, datos.categorias);
+        mostrarDetalle(producto, categorias);
+        mostrarSimilares(producto, productos, categorias);
         estadoDetalle.hidden = true;
     } catch (error) {
         console.error("Error al cargar el detalle:", error);
         detalleProducto.hidden = true;
         seccionSimilares.hidden = true;
-        mostrarEstado("No se pudo cargar el producto. Inténtalo nuevamente.", true);
+        if (error.status === 404 && error.ruta === "/productos/" + idProducto) {
+            mostrarEstado("El producto solicitado no está disponible. Vuelve al catálogo.");
+        } else {
+            mostrarEstado("No se pudo cargar el producto. Inténtalo nuevamente.", true);
+        }
     }
 }
 

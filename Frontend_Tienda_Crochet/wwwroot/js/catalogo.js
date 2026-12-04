@@ -1,4 +1,4 @@
-// Catálogo temporal: obtiene los productos desde un archivo JSON.
+// Catálogo: obtiene los productos y categorías desde la API.
 const contenedor = document.getElementById("productos");
 const mensaje = document.getElementById("mensaje");
 const cantidadProductos = document.getElementById("cantidadProductos");
@@ -63,8 +63,12 @@ function crearTarjeta(producto) {
 }
 
 function mostrarProductos() {
+    // Conserva los enlaces CAT01...CAT04 y los compara con los IDs numéricos de SQL.
+    const idCategoria = categoriaSeleccionada === "todas"
+        ? null
+        : Number(categoriaSeleccionada.slice(3));
     const filtrados = productos.filter(producto =>
-        categoriaSeleccionada === "todas" || producto.categoriaId === categoriaSeleccionada
+        categoriaSeleccionada === "todas" || producto.categoriaId === idCategoria
     );
 
     contenedor.replaceChildren();
@@ -96,20 +100,16 @@ async function cargarCatalogo() {
     mostrarMensaje("Cargando productos…");
 
     try {
-        const respuesta = await fetch("datos/productos.json");
-        if (!respuesta.ok) {
-            throw new Error("Error HTTP " + respuesta.status);
-        }
-
-        const datos = await respuesta.json();
-        if (!Array.isArray(datos.productos) || !Array.isArray(datos.categorias)) {
+        const [datosProductos, datosCategorias] = await Promise.all([
+            consultarApi("/productos"),
+            consultarApi("/categorias")
+        ]);
+        if (!Array.isArray(datosProductos) || !Array.isArray(datosCategorias)) {
             throw new Error("Formato de datos incorrecto.");
         }
 
-        categorias = datos.categorias;
-        productos = datos.productos.filter(producto =>
-            producto.estado === "activo" && producto.reservadoParaEmprendimiento === false
-        );
+        productos = datosProductos;
+        categorias = datosCategorias;
 
         mostrarProductos();
         botones.forEach(boton => boton.disabled = false);
