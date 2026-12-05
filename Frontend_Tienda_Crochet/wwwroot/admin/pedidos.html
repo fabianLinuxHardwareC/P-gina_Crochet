@@ -9,7 +9,8 @@
     <title>Pedidos registrados | Administración | Crochet Paradise</title>
     <link rel="stylesheet" href="../css/identidad.css?v=1.6">
     <script src="../js/api.js?v=1.8" defer></script>
-    <script src="../js/sesion.js?v=1.8" defer></script>
+    <script src="../js/sesion.js?v=1.9" defer></script>
+    <script src="../js/adminPedidos.js?v=2.0" defer></script>
 </head>
     <body class="administracion">
         <!-- Encabezado y navegación -->
@@ -33,36 +34,24 @@
                 <h3>Pedidos de clientes</h3>
                 <div class="contenedor-tabla">
                     <table>
-                        <caption>Pedidos registrados (ejemplo)</caption>
+                        <caption>Pedidos registrados</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Pedido</th>
-                                <th scope="col">Fecha</th>
+                                <th scope="col">Fecha (Panamá)</th>
                                 <th scope="col">Cliente</th>
                                 <th scope="col">Total</th>
                                 <th scope="col">Acción</th>
                             </tr>
                         </thead>
-                        <tbody>
-                            <tr>
-                                <td>PED-001</td>
-                                <td>27/11/2026</td>
-                                <td>María Ejemplo</td>
-                                <td>B/. 22.00</td>
-                                <td><a class="boton" href="detalle-pedido.html">Ver detalle</a></td>
-                            </tr>
-                            <tr>
-                                <td>PED-002</td>
-                                <td>27/11/2026</td>
-                                <td>Cliente Ejemplo</td>
-                                <td>B/. 5.00</td>
-                                <td><a class="boton" href="detalle-pedido.html">Ver detalle</a></td>
-                            </tr>
+                        <tbody id="tablaPedidos">
+                            <tr><td colspan="5">Consultando pedidos...</td></tr>
                         </tbody>
                     </table>
                 </div>
                 <p class="aviso">Consulta de pedidos simulados. No se permiten modificaciones, cobros ni eliminación de pedidos.</p>
                 <p class="mensaje" id="mensaje" role="status" hidden></p>
+                <div class="acciones"><button type="button" id="reintentarPedidos" hidden>Reintentar consulta</button></div>
             </section>
         </main>
 

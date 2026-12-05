@@ -9,7 +9,8 @@
     <link rel="stylesheet" href="../css/responsive.css?v=1.6">
     <link rel="stylesheet" href="../css/identidad.css?v=1.6">
     <script src="../js/api.js?v=1.8" defer></script>
-    <script src="../js/sesion.js?v=1.8" defer></script>
+    <script src="../js/sesion.js?v=1.9" defer></script>
+    <script src="../js/detallePedido.js?v=2.0" defer></script>
 </head>
     <body class="administracion">
         <!-- Encabezado y navegación -->
@@ -19,7 +20,7 @@
             <nav aria-label="Navegación principal" hidden>
                 <ul>
                     <li><a href="productos.html">Productos</a></li>
-                    <li><a href="pedidos.html">Pedidos</a></li>
+                    <li><a href="pedidos.html" aria-current="true">Pedidos</a></li>
                     <li><button type="button" id="cerrarSesion">Cerrar sesión</button></li>
                 </ul>
             </nav>
@@ -31,10 +32,10 @@
             <h2>Detalle del pedido</h2>
             <div class="dos-columnas">
                 <section class="panel">
-                    <h3>Pedido PED-001 (ejemplo)</h3>
-                    <p>Fecha: 27/11/2026</p>
-                    <p>Cliente: María Ejemplo</p>
-                    <p>maria@example.com</p>
+                    <h3 id="tituloPedido">Consultando pedido...</h3>
+                    <p id="fechaPedido" hidden></p>
+                    <p id="clientePedido" hidden></p>
+                    <p id="correoPedido" hidden></p>
                     <a class="boton" href="pedidos.html">Volver a pedidos</a>
                 </section>
                 <section class="panel">
@@ -50,25 +51,15 @@
                                     <th scope="col">Subtotal</th>
                                 </tr>
                             </thead>
-                            <tbody>
-                                <tr>
-                                    <td>Ovillo de lana</td>
-                                    <td>3</td>
-                                    <td>B/. 5.00</td>
-                                    <td>B/. 15.00</td>
-                                </tr>
-                                <tr>
-                                    <td>Ganchillo</td>
-                                    <td>2</td>
-                                    <td>B/. 3.50</td>
-                                    <td>B/. 7.00</td>
-                                </tr>
+                            <tbody id="tablaDetallePedido">
+                                <tr><td colspan="4">Consultando artículos...</td></tr>
                             </tbody>
                         </table>
                     </div>
-                    <p class="total">Total del pedido: <strong>B/. 22.00</strong></p>
+                    <p class="total" id="resumenTotal" hidden>Total del pedido: <strong id="totalPedido"></strong></p>
                     <p class="aviso">El precio unitario histórico se conserva y no puede editarse desde esta vista.</p>
                     <p class="mensaje" id="mensaje" role="status" hidden></p>
+                    <div class="acciones"><button type="button" id="reintentarDetalle" hidden>Reintentar consulta</button></div>
                 </section>
             </div>
         </main>
