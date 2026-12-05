@@ -7,8 +7,10 @@
     <link rel="stylesheet" href="css/responsive.css?v=1.6">
     <title>Iniciar sesión | Crochet Paradise</title>
     <link rel="stylesheet" href="css/identidad.css?v=1.6">
+    <script src="js/api.js?v=1.8" defer></script>
+    <script src="js/sesion.js?v=1.8" defer></script>
 </head>
-    <body>
+    <body data-pagina-acceso>
         <!-- Encabezado y navegación -->
         <header>
             <a class="marca" href="index.html" aria-label="Crochet Paradise, volver al inicio"><img class="logo-tienda" src="img/general/logo-crochet-paradise.svg" alt="Crochet Paradise" width="285" height="100"></a>
@@ -30,17 +32,18 @@
             <div class="dos-columnas">
                 <section class="panel">
                     <h3>Accede a tu cuenta</h3>
-                    <!-- Acceso común para clientes y administrador. El rol se verificará en el Backend. -->
+                    <!-- Acceso común para clientes y administrador. El rol se verifica en el Backend. -->
                     <form id="formLogin" method="post">
                         <div class="campo">
                             <label for="correo">Correo electrónico</label>
-                            <input type="email" id="correo" name="correo" placeholder="nombre@ejemplo.com" required autocomplete="username">
+                            <input type="email" id="correo" name="correo" placeholder="nombre@ejemplo.com" required autocomplete="username" maxlength="150">
                         </div>
                         <div class="campo">
                             <label for="contrasena">Contraseña</label>
                             <input type="password" id="contrasena" name="contrasena" required autocomplete="current-password">
                         </div>
-                        <button type="button" id="iniciarSesion">Iniciar sesión</button>
+                        <button type="submit" id="iniciarSesion" disabled>Iniciar sesión</button>
+                        <noscript><p class="aviso">Activa JavaScript para utilizar este formulario.</p></noscript>
                     </form>
                     <p class="aviso">Si no puedes ingresar, revisa el correo y la contraseña.</p>
                     <p class="mensaje" id="mensaje" role="status" hidden></p>

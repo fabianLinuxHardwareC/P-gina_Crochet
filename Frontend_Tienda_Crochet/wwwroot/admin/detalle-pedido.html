@@ -8,13 +8,15 @@
     <link rel="stylesheet" href="../css/administracion.css?v=1.6">
     <link rel="stylesheet" href="../css/responsive.css?v=1.6">
     <link rel="stylesheet" href="../css/identidad.css?v=1.6">
+    <script src="../js/api.js?v=1.8" defer></script>
+    <script src="../js/sesion.js?v=1.8" defer></script>
 </head>
     <body class="administracion">
         <!-- Encabezado y navegación -->
         <header>
             <a class="marca" href="../index.html" aria-label="Crochet Paradise, volver al inicio"><img class="logo-tienda" src="../img/general/logo-crochet-paradise.svg" alt="Crochet Paradise" width="285" height="100"></a>
             <span class="etiqueta-admin">Administración</span>
-            <nav aria-label="Navegación principal">
+            <nav aria-label="Navegación principal" hidden>
                 <ul>
                     <li><a href="productos.html">Productos</a></li>
                     <li><a href="pedidos.html">Pedidos</a></li>
@@ -24,7 +26,8 @@
         </header>
 
         <!-- Contenido principal -->
-        <main>
+        <p class="aviso" id="estadoSesion" role="status">Verificando sesión...</p>
+        <main data-rol-requerido="Administrador" hidden>
             <h2>Detalle del pedido</h2>
             <div class="dos-columnas">
                 <section class="panel">

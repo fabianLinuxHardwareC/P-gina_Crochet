@@ -7,8 +7,10 @@
     <link rel="stylesheet" href="css/responsive.css?v=1.6">
     <title>Crear cuenta | Crochet Paradise</title>
     <link rel="stylesheet" href="css/identidad.css?v=1.6">
+    <script src="js/api.js?v=1.8" defer></script>
+    <script src="js/sesion.js?v=1.8" defer></script>
 </head>
-    <body>
+    <body data-pagina-acceso>
         <!-- Encabezado y navegación -->
         <header>
             <a class="marca" href="index.html" aria-label="Crochet Paradise, volver al inicio"><img class="logo-tienda" src="img/general/logo-crochet-paradise.svg" alt="Crochet Paradise" width="285" height="100"></a>
@@ -30,21 +32,21 @@
             <div class="dos-columnas">
                 <section class="panel">
                     <h3>Datos de tu cuenta</h3>
-                    <!-- El registro se conectará a la API en una etapa posterior. -->
+                    <!-- Registro de clientes mediante la API. -->
                     <form id="formRegistro" method="post">
                         <div class="fila-campos">
                             <div class="campo">
                                 <label for="nombre">Nombre</label>
-                                <input type="text" id="nombre" name="nombre" placeholder="Nombre" required autocomplete="given-name">
+                                <input type="text" id="nombre" name="nombre" placeholder="Nombre" required autocomplete="given-name" maxlength="100">
                             </div>
                             <div class="campo">
                                 <label for="apellido">Apellido</label>
-                                <input type="text" id="apellido" name="apellido" placeholder="Apellido" required autocomplete="family-name">
+                                <input type="text" id="apellido" name="apellido" placeholder="Apellido" required autocomplete="family-name" maxlength="100">
                             </div>
                         </div>
                         <div class="campo">
                             <label for="correo">Correo electrónico</label>
-                            <input type="email" id="correo" name="correo" placeholder="nombre@ejemplo.com" required autocomplete="email">
+                            <input type="email" id="correo" name="correo" placeholder="nombre@ejemplo.com" required autocomplete="email" maxlength="150">
                         </div>
                         <div class="campo">
                             <label for="contrasena">Contraseña</label>
@@ -54,7 +56,8 @@
                             <label for="confirmarContrasena">Confirmar contraseña</label>
                             <input type="password" id="confirmarContrasena" name="confirmarContrasena" required autocomplete="new-password">
                         </div>
-                        <button type="button" id="crearCuenta">Crear cuenta</button>
+                        <button type="submit" id="crearCuenta" disabled>Crear cuenta</button>
+                        <noscript><p class="aviso">Activa JavaScript para utilizar este formulario.</p></noscript>
                     </form>
                     <p class="aviso">Todos los campos son obligatorios. Las contraseñas deben coincidir.</p>
                     <p class="mensaje" id="mensaje" role="status" hidden></p>

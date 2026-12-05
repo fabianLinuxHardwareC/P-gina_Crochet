@@ -7,6 +7,8 @@
     <link rel="stylesheet" href="css/responsive.css?v=1.6">
     <title>Carrito | Crochet Paradise</title>
     <link rel="stylesheet" href="css/identidad.css?v=1.6">
+    <script src="js/api.js?v=1.8" defer></script>
+    <script src="js/sesion.js?v=1.8" defer></script>
 </head>
     <body>
         <!-- Encabezado y navegación -->
@@ -67,8 +69,8 @@
                     <h3>Resumen del carrito</h3>
                     <p>5 artículos</p>
                     <p class="total">Total: <strong>B/. 22.00</strong></p>
-                    <p class="aviso">Inicia sesión para confirmar el pedido. Tu carrito se conservará.</p>
-                    <a class="boton" href="registrarse.html">Registrarse para continuar</a>
+                    <p class="aviso" id="avisoAccesoCarrito">Inicia sesión para confirmar el pedido. Tu carrito se conservará.</p>
+                    <a class="boton" id="accesoCarrito" href="registrarse.html">Registrarse para continuar</a>
                     <!-- Variante para cliente autenticado: JavaScript decidirá cuándo mostrarla. -->
                     <div hidden id="carritoAutenticado"><a class="boton" href="confirmar-compra.html">Continuar a confirmación</a></div>
                     <p class="mensaje" id="mensaje" role="status" hidden></p>
