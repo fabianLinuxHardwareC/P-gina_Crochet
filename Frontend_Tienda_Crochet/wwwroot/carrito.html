@@ -8,7 +8,9 @@
     <title>Carrito | Crochet Paradise</title>
     <link rel="stylesheet" href="css/identidad.css?v=1.6">
     <script src="js/api.js?v=1.8" defer></script>
-    <script src="js/sesion.js?v=1.8" defer></script>
+    <script src="js/sesion.js?v=1.9" defer></script>
+    <script src="js/carrito.js?v=1.9" defer></script>
+    <script src="js/carritoPagina.js?v=1.9" defer></script>
 </head>
     <body>
         <!-- Encabezado y navegación -->
@@ -34,7 +36,7 @@
                     <h3>Artículos seleccionados</h3>
                     <div class="contenedor-tabla">
                         <table>
-                            <caption>Artículos del carrito (ejemplo)</caption>
+                            <caption>Artículos del carrito</caption>
                             <thead>
                                 <tr>
                                     <th scope="col">Producto</th>
@@ -44,34 +46,21 @@
                                     <th scope="col">Acción</th>
                                 </tr>
                             </thead>
-                            <tbody>
-                                <tr>
-                                    <td><span class="imagen-miniatura">Img.</span> Ovillo de lana</td>
-                                    <td>B/. 5.00</td>
-                                    <td><div class="control-cantidad"><button type="button" aria-label="Disminuir cantidad de Ovillo de lana">−</button> <input type="number" name="cantidad1" aria-label="Cantidad de Ovillo de lana" min="1" max="10" step="1" value="3"> <button type="button" aria-label="Aumentar cantidad de Ovillo de lana">+</button></div></td>
-                                    <td>B/. 15.00</td>
-                                    <td><button type="button" aria-label="Quitar Ovillo de lana">Quitar</button></td>
-                                </tr>
-                                <tr>
-                                    <td><span class="imagen-miniatura">Img.</span> Ganchillo</td>
-                                    <td>B/. 3.50</td>
-                                    <td><div class="control-cantidad"><button type="button" aria-label="Disminuir cantidad de Ganchillo">−</button> <input type="number" name="cantidad2" aria-label="Cantidad de Ganchillo" min="1" max="5" step="1" value="2"> <button type="button" aria-label="Aumentar cantidad de Ganchillo">+</button></div></td>
-                                    <td>B/. 7.00</td>
-                                    <td><button type="button" aria-label="Quitar Ganchillo">Quitar</button></td>
-                                </tr>
-                            </tbody>
+                            <tbody id="articulosCarrito"></tbody>
                         </table>
                     </div>
+                    <p id="estadoCarrito" role="status">Cargando carrito...</p>
+                    <button type="button" id="reintentarCarrito" hidden>Reintentar</button>
                     <p>Modifica las cantidades o retira artículos antes de continuar.</p>
                     <a class="boton" href="catalogo.html">Seguir comprando</a>
                 </section>
                 <aside class="panel resumen-carrito">
                     <h3>Resumen del carrito</h3>
-                    <p>5 artículos</p>
-                    <p class="total">Total: <strong>B/. 22.00</strong></p>
-                    <p class="aviso" id="avisoAccesoCarrito">Inicia sesión para confirmar el pedido. Tu carrito se conservará.</p>
-                    <a class="boton" id="accesoCarrito" href="registrarse.html">Registrarse para continuar</a>
-                    <!-- Variante para cliente autenticado: JavaScript decidirá cuándo mostrarla. -->
+                    <p id="cantidadCarrito">Cargando artículos...</p>
+                    <p class="total">Total: <strong id="totalCarrito">B/. 0.00</strong></p>
+                    <p class="aviso" id="avisoAccesoCarrito" role="status">Verificando sesión y existencias...</p>
+                    <a class="boton" id="accesoCarrito" hidden href="registrarse.html">Registrarse para continuar</a>
+                    <!-- Solo un cliente puede confirmar un pedido. -->
                     <div hidden id="carritoAutenticado"><a class="boton" href="confirmar-compra.html">Continuar a confirmación</a></div>
                     <p class="mensaje" id="mensaje" role="status" hidden></p>
                 </aside>

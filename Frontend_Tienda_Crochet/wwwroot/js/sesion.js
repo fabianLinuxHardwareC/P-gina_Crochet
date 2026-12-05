@@ -1,5 +1,5 @@
 // Registro, acceso y navegación según la sesión real de la API.
-(() => {
+const sesionPreparada = (() => {
     const formRegistro = document.getElementById("formRegistro");
     const formLogin = document.getElementById("formLogin");
     const formulario = formRegistro || formLogin;
@@ -97,15 +97,7 @@
         }
         if (usuario && salir) salir.addEventListener("click", cerrarSesion);
 
-        // El carrito aún es una vista de ejemplo; no habilitar compras en esta etapa.
-        const avisoCarrito = document.getElementById("avisoAccesoCarrito");
-        const accesoCarrito = document.getElementById("accesoCarrito");
-        if (usuario && avisoCarrito && accesoCarrito) {
-            accesoCarrito.hidden = true;
-            avisoCarrito.textContent = usuario.rol === "Cliente"
-                ? "Sesión iniciada. La confirmación de pedidos se conectará en la siguiente etapa."
-                : "La cuenta administrativa no puede confirmar pedidos.";
-        }
+
     }
 
     async function registrar(evento) {
@@ -195,6 +187,7 @@
             if (formLogin && new URLSearchParams(window.location.search).get("registro") === "correcto") {
                 mostrarMensaje("Cuenta creada correctamente. Ya puedes iniciar sesión.");
             }
+            return usuario;
         } catch (error) {
             // Sin verificación no se muestra el contenido de las páginas restringidas.
             if (rolRequerido) {
@@ -218,5 +211,5 @@
             window.location.reload();
         }
     });
-    prepararSesion();
+    return prepararSesion();
 })();

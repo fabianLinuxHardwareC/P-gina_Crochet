@@ -7,6 +7,9 @@ const detalleProducto = document.getElementById("detalleProducto");
 const seccionSimilares = document.getElementById("seccionSimilares");
 const listaSimilares = document.getElementById("listaSimilares");
 const cantidad = document.getElementById("cantidad");
+const agregarCarrito = document.getElementById("agregarCarrito");
+const notaCarrito = document.getElementById("notaCarrito");
+let productoActual = null;
 
 // El ID llega desde el enlace «Ver detalle» del catálogo.
 const idParametro = new URLSearchParams(window.location.search).get("id");
@@ -64,7 +67,7 @@ function mostrarDetalle(producto, categorias) {
     stock.classList.toggle("agotado", producto.stock <= 0);
     mostrarImagen(document.getElementById("imagenProducto"), producto);
 
-    // La cantidad queda preparada para la futura implementación del carrito.
+    productoActual = producto;
     const disponible = producto.stock > 0;
     cantidad.disabled = !disponible;
     cantidad.value = disponible ? "1" : "";
@@ -77,10 +80,43 @@ function mostrarDetalle(producto, categorias) {
         ? "Selecciona de 1 a " + producto.stock + " unidades, sin superar el stock."
         : "Este producto está agotado y no se puede agregar al carrito.";
 
-    // No se simula una compra ni se modifica el inventario en esta etapa.
-    document.getElementById("agregarCarrito").disabled = true;
+    agregarCarrito.disabled = !disponible;
+    notaCarrito.textContent = disponible ? "Puedes agregar productos sin iniciar sesión. Las existencias se descuentan al confirmar el pedido." : "No hay unidades disponibles.";
     detalleProducto.hidden = false;
 }
+
+// Agregar al carrito no modifica el inventario de SQL Server.
+agregarCarrito.addEventListener("click", async () => {
+    if (!productoActual || agregarCarrito.disabled) return;
+    const unidades = cantidad.valueAsNumber;
+    if (!Number.isInteger(unidades) || unidades < 1 || unidades > productoActual.stock) {
+        notaCarrito.textContent = "Selecciona una cantidad entera dentro de las existencias disponibles.";
+        return;
+    }
+    agregarCarrito.disabled = true;
+    try {
+        const anterior = productoActual;
+        const vigente = await consultarApi("/productos/" + anterior.id);
+        if (!vigente || vigente.id !== anterior.id) throw new Error("No se pudo verificar el producto.");
+        if (vigente.precio !== anterior.precio || vigente.stock !== anterior.stock) {
+            mostrarDetalle(vigente, categoriasSimilares);
+            if (vigente.stock > 0) cantidad.value = String(Math.min(unidades, vigente.stock));
+            notaCarrito.textContent = "El precio o las existencias cambiaron. Revisa los datos antes de agregar.";
+            return;
+        }
+        const total = Carrito.agregar(vigente, unidades);
+        notaCarrito.textContent = "Producto agregado. Tienes " + total + " unidad(es) de este producto en el carrito.";
+    } catch (error) {
+        notaCarrito.textContent = error.status === 404 ? "El producto ya no está disponible." :
+            (error instanceof TypeError ? "No se pudo verificar el producto. Inténtalo de nuevo." : error.message);
+        if (error.status === 404) {
+            productoActual = null;
+            cantidad.disabled = true;
+        }
+    } finally {
+        agregarCarrito.disabled = !productoActual || productoActual.stock <= 0;
+    }
+});
 
 function crearTarjetaSimilar(producto, categorias) {
     const tarjeta = crearElemento("article", "", "tarjeta-producto tarjeta-navegable");
@@ -159,6 +195,8 @@ function mostrarEstado(texto, permitirReintento = false) {
 }
 
 async function cargarDetalle() {
+    productoActual = null;
+    agregarCarrito.disabled = true;
     detalleProducto.hidden = true;
     seccionSimilares.hidden = true;
     mostrarEstado("Cargando producto…");
