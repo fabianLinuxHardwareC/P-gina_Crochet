@@ -94,7 +94,9 @@
         cantidadCarrito.textContent = unidades + (unidades === 1 ? " artículo" : " artículos");
         const total = Carrito.total(articulos);
         totalCarrito.textContent = Number.isSafeInteger(total) ? Carrito.monto(total) : "—";
-        estadoCarrito.textContent = !articulos.length ? "Tu carrito está vacío." : "Precios y existencias consultados en la API.";
+        estadoCarrito.textContent = !articulos.length ? "Tu carrito está vacío." : "";
+        estadoCarrito.hidden = articulos.length > 0;
+        aviso.hidden = false;
         acceso.hidden = true;
         autenticado.hidden = true;
         const enlaceConfirmar = autenticado.querySelector("a");
@@ -104,7 +106,8 @@
             if (usuario?.rol === "Cliente" && usuario.id === pendiente.usuarioId) autenticado.hidden = false;
             else if (usuario === null) { acceso.hidden = false; aviso.textContent += " Inicia sesión con el cliente que lo solicitó."; }
         } else if (!articulos.length) {
-            aviso.textContent = "Agrega productos desde el catálogo para continuar.";
+            aviso.textContent = "";
+            aviso.hidden = true;
         } else if (articulos.some(a => !a.valido) || !Carrito.totalValido(articulos)) {
             aviso.textContent = "Revisa las cantidades, existencias o el importe de los artículos antes de continuar.";
         } else if (usuario === undefined) {
@@ -125,6 +128,8 @@
         tabla.replaceChildren();
         acceso.hidden = autenticado.hidden = true;
         reintentar.hidden = true;
+        estadoCarrito.hidden = false;
+        aviso.hidden = true;
         estadoCarrito.textContent = "Cargando carrito...";
         try {
             usuario = await sesionPreparada;
@@ -134,6 +139,7 @@
         } catch {
             estadoCarrito.textContent = "No se pudo cargar el carrito. Comprueba la API y el almacenamiento del navegador.";
             aviso.textContent = "No se puede confirmar la compra sin verificar el carrito.";
+            aviso.hidden = false;
             cantidadCarrito.textContent = "—";
             totalCarrito.textContent = "—";
             reintentar.hidden = false;

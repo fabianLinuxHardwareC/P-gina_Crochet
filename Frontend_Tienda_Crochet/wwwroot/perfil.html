@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilos.css?v=1.6">
+    <link rel="stylesheet" href="css/responsive.css?v=1.6">
+    <title>Mi perfil | Crochet Paradise</title>
+    <link rel="stylesheet" href="css/identidad.css?v=2.1">
+    <script src="js/api.js?v=1.8" defer></script>
+    <script src="js/fotoPerfil.js?v=2.1" defer></script>
+    <script src="js/sesion.js?v=2.1" defer></script>
+    <script src="js/perfil.js?v=2.1" defer></script>
+</head>
+    <body>
+        <!-- Encabezado y navegación -->
+        <header>
+            <a class="marca" href="index.html" aria-label="Crochet Paradise, volver al inicio"><img class="logo-tienda" src="img/general/logo-crochet-paradise.svg" alt="Crochet Paradise" width="285" height="100"></a>
+            <nav aria-label="Navegación principal" hidden>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="catalogo.html">Catálogo</a></li>
+                    <li><a href="carrito.html">Carrito</a></li>
+                    <li><a href="nosotros.html?v=2.1">Nosotros</a></li>
+                    <li><a href="soporte.html">Soporte</a></li>
+                    <li><a href="registrarse.html">Registrarse</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Contenido principal -->
+        <p class="aviso" id="estadoSesion" role="status">Verificando sesión...</p>
+        <main data-requiere-sesion hidden>
+            <h2>Mi perfil</h2>
+            <div class="dos-columnas perfil-cuenta">
+                <section class="panel perfil-datos" aria-labelledby="tituloPerfil">
+                    <div class="avatar-perfil" id="fotoPerfil" role="img" aria-label="Foto de perfil"></div>
+                    <span class="perfil-rol" id="rolPerfil"></span>
+                    <h3 id="tituloPerfil">Mi cuenta</h3>
+                    <dl class="perfil-lista">
+                        <div><dt>Nombre</dt><dd id="nombrePerfil"></dd></div>
+                        <div><dt>Apellido</dt><dd id="apellidoPerfil"></dd></div>
+                        <div><dt>Correo electrónico</dt><dd id="correoPerfil"></dd></div>
+                    </dl>
+                    <a class="boton" href="index.html">Volver a inicio</a>
+                </section>
+                <section class="panel perfil-edicion" aria-labelledby="tituloFoto">
+                    <h3 id="tituloFoto">Personaliza tu foto de perfil</h3>
+                    <p>Elige una fotografía que te represente.</p>
+                    <form id="formFotoUrl" method="post">
+                        <div class="campo">
+                            <label for="urlFoto">Desde una URL</label>
+                            <input type="url" id="urlFoto" placeholder="https://ejemplo.com/foto.jpg" maxlength="2048" required autocomplete="off">
+                        </div>
+                        <button type="submit" id="guardarUrl" disabled>Guardar foto desde URL</button>
+                    </form>
+                    <hr>
+                    <form id="formFotoArchivo" method="post">
+                        <div class="campo">
+                            <label for="archivoFoto">Desde tu computadora</label>
+                            <input type="file" id="archivoFoto" accept="image/jpeg,image/png,image/webp" required>
+                            <small>JPG, PNG o WebP · máximo 5 MB.</small>
+                        </div>
+                        <button type="submit" id="guardarArchivo" disabled>Guardar foto del equipo</button>
+                    </form>
+                    <div class="acciones perfil-acciones">
+                        <button type="button" id="quitarFoto" class="boton-quitar-foto" disabled>Quitar foto</button>
+                    </div>
+                    <p class="perfil-nota">La foto se conserva en este navegador para tu cuenta.</p>
+                    <p class="mensaje" id="mensajePerfil" role="status" aria-live="polite" hidden></p>
+                </section>
+            </div>
+        </main>
+
+        <footer class="pie-institucional">
+    <div class="pie-contenido">
+        <div class="pie-universidad">
+            <a href="https://utp.ac.pa/" target="_blank" rel="noopener noreferrer" aria-label="Universidad Tecnológica de Panamá (abre otra pestaña)">
+                <img class="logo-utp" src="https://utp.ac.pa/sites/default/files/documentos/2024/imagen/11_logo_utp_-_blanco_rgb_sin_fondo.png" alt="" width="100" height="100" loading="lazy">
+                <strong>Universidad Tecnológica de Panamá (UTP)</strong>
+            </a>
+            <p>Proyecto Final de Desarrollo IV y Desarrollo V</p>
+        </div>
+        <div class="pie-estudiantes">
+            <h2>Estudiantes</h2>
+            <ul><li>Fabián Ferrer</li><li>Alvin Nuñez</li><li>Reynaldo Gonzalez</li></ul>
+        </div>
+        <div class="pie-recursos">
+            <h2>Recursos del proyecto</h2>
+            <a href="creditos-imagenes.html"><img src="img/general/icono-tela.svg" alt="" width="22" height="22"> Créditos del catálogo</a>
+            <a href="https://github.com/fabianLinuxHardwareC/P-gina_Crochet" target="_blank" rel="noopener noreferrer" aria-label="Repositorio GitHub (abre otra pestaña)"><img src="img/general/icono-github.svg" alt="" width="22" height="22"> Repositorio GitHub</a>
+            <p class="pie-url">github.com/fabianLinuxHardwareC/P-gina_Crochet</p>
+        </div>
+    </div>
+    <div class="pie-nota">Crochet Paradise · Demostración educativa, sin ventas reales.</div>
+</footer>
+    </body>
+</html>

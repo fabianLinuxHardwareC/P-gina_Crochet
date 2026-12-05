@@ -6,6 +6,7 @@ const sesionPreparada = (() => {
     const boton = formulario?.querySelector('button[type="submit"]');
     const principal = document.querySelector("main");
     const rolRequerido = principal?.dataset.rolRequerido;
+    const requiereSesion = Boolean(rolRequerido || principal?.hasAttribute("data-requiere-sesion"));
     const paginaAdmin = document.body.classList.contains("administracion");
     const prefijo = paginaAdmin ? "../" : "";
     const paginaAcceso = document.body.hasAttribute("data-pagina-acceso");
@@ -95,9 +96,24 @@ const sesionPreparada = (() => {
                 item.before(admin);
             }
         }
-        if (usuario && salir) salir.addEventListener("click", cerrarSesion);
-
-
+        if (usuario && salir) {
+            salir.addEventListener("click", cerrarSesion);
+            const itemPerfil = document.createElement("li");
+            const enlacePerfil = document.createElement("a");
+            enlacePerfil.href = prefijo + "perfil.html";
+            enlacePerfil.className = "enlace-perfil";
+            if (principal?.hasAttribute("data-requiere-sesion")) {
+                enlacePerfil.setAttribute("aria-current", "page");
+            }
+            const avatar = document.createElement("span");
+            avatar.id = "avatarNavegacion";
+            avatar.className = "avatar-navegacion";
+            avatar.setAttribute("aria-hidden", "true");
+            FotoPerfil.pintar(avatar, usuario, FotoPerfil.leer(usuario));
+            enlacePerfil.append(avatar, document.createTextNode("Mi perfil"));
+            itemPerfil.append(enlacePerfil);
+            salir.closest("li").before(itemPerfil);
+        }
     }
 
     async function registrar(evento) {
@@ -163,12 +179,12 @@ const sesionPreparada = (() => {
         if (formLogin) formLogin.addEventListener("submit", iniciarSesion);
         try {
             const usuario = await consultarUsuarioActual();
-            if (rolRequerido) {
+            if (requiereSesion) {
                 if (!usuario) {
                     window.location.replace(prefijo + "iniciar-sesion.html");
                     return;
                 }
-                if (usuario.rol !== rolRequerido) {
+                if (rolRequerido && usuario.rol !== rolRequerido) {
                     irSegunRol(usuario);
                     return;
                 }
@@ -178,7 +194,7 @@ const sesionPreparada = (() => {
                 return;
             }
             actualizarNavegacion(usuario);
-            if (rolRequerido) {
+            if (requiereSesion) {
                 estadoSesion.hidden = true;
                 navegacion.hidden = false;
                 principal.hidden = false;
@@ -190,7 +206,7 @@ const sesionPreparada = (() => {
             return usuario;
         } catch (error) {
             // Sin verificación no se muestra el contenido de las páginas restringidas.
-            if (rolRequerido) {
+            if (requiereSesion) {
                 mostrarErrorSesion("No se pudo verificar la sesión. Recarga la página o vuelve al inicio.");
             } else if (formulario) {
                 mostrarMensaje(describirError(error));
@@ -204,7 +220,7 @@ const sesionPreparada = (() => {
     // Al volver con Atrás, comprobar de nuevo una página restaurada de la memoria del navegador.
     window.addEventListener("pageshow", evento => {
         if (evento.persisted) {
-            if (rolRequerido) {
+            if (requiereSesion) {
                 principal.hidden = true;
                 navegacion.hidden = true;
             }
